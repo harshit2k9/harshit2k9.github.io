@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Harshit Kumar | Software Developer & Creator</title>
+  <title>Harshit Kumar | Developer, Founder &amp; Builder</title>
+  <meta name="description" content="Profile of Harshit Kumar — DTU undergrad, full-stack and ML developer, co-founder of Fly High Local. Apps, websites, achievements and courses." />
   <style>
     :root {
       --bg: #0f172a;
@@ -15,18 +16,12 @@
       --accent-hover: #0ea5e9;
       --border: #334155;
       --radius: 12px;
-      --max-width: 1000px;
+      --max-width: 1080px;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
@@ -36,12 +31,8 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+    a { color: inherit; text-decoration: none; }
 
-    /* Navigation */
     header {
       position: sticky;
       top: 0;
@@ -60,45 +51,19 @@
       align-items: center;
     }
 
-    .logo {
-      font-size: 1.25rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-    }
+    .logo { font-size: 1.25rem; font-weight: 700; letter-spacing: -0.02em; }
+    .logo span { color: var(--accent); }
 
-    .logo span {
-      color: var(--accent);
-    }
+    nav ul { list-style: none; display: flex; gap: 1.5rem; flex-wrap: wrap; }
+    nav a { color: var(--text-secondary); font-size: 0.9rem; font-weight: 500; transition: color 0.2s ease; }
+    nav a:hover { color: var(--accent); }
 
-    nav ul {
-      list-style: none;
-      display: flex;
-      gap: 2rem;
-    }
+    main { max-width: var(--max-width); margin: 0 auto; padding: 0 1.5rem; }
 
-    nav a {
-      color: var(--text-secondary);
-      font-size: 0.95rem;
-      font-weight: 500;
-      transition: color 0.2s ease;
-    }
+    section { padding: 4rem 0; border-bottom: 1px solid var(--border); }
+    section:last-of-type { border-bottom: none; }
 
-    nav a:hover {
-      color: var(--accent);
-    }
-
-    /* Main Container */
-    main {
-      max-width: var(--max-width);
-      margin: 0 auto;
-      padding: 0 1.5rem;
-    }
-
-    /* Hero Section */
-    .hero {
-      padding: 6rem 0 4.5rem;
-      border-bottom: 1px solid var(--border);
-    }
+    .hero { padding: 5rem 0 3.5rem; border-bottom: 1px solid var(--border); }
 
     .badge {
       display: inline-block;
@@ -113,280 +78,142 @@
     }
 
     .hero h1 {
-      font-size: clamp(2.25rem, 5vw, 3.5rem);
+      font-size: clamp(2rem, 5vw, 3.25rem);
       font-weight: 800;
       line-height: 1.15;
       letter-spacing: -0.03em;
       margin-bottom: 1.25rem;
     }
+    .hero h1 span { color: var(--accent); }
 
-    .hero h1 span {
-      color: var(--accent);
-    }
+    .hero p { font-size: 1.1rem; color: var(--text-secondary); max-width: 720px; margin-bottom: 2rem; }
 
-    .hero p {
-      font-size: 1.15rem;
-      color: var(--text-secondary);
-      max-width: 650px;
-      margin-bottom: 2rem;
-    }
-
-    .cta-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 1rem;
-    }
+    .cta-group { display: flex; flex-wrap: wrap; gap: 1rem; }
 
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 0.75rem 1.5rem;
+      padding: 0.7rem 1.4rem;
       border-radius: 8px;
       font-weight: 600;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       transition: all 0.2s ease;
       cursor: pointer;
+      border: 1px solid transparent;
     }
+    .btn-primary { background-color: var(--accent); color: #0f172a; }
+    .btn-primary:hover { background-color: var(--accent-hover); transform: translateY(-1px); }
+    .btn-secondary { background-color: var(--surface); color: var(--text-primary); border-color: var(--border); }
+    .btn-secondary:hover { background-color: var(--surface-hover); }
+    .btn-small { padding: 0.45rem 0.9rem; font-size: 0.82rem; }
 
-    .btn-primary {
-      background-color: var(--accent);
-      color: #0f172a;
-    }
+    .section-header { margin-bottom: 2rem; }
+    .section-header h2 { font-size: 1.75rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 0.4rem; }
+    .section-header p { color: var(--text-secondary); font-size: 0.95rem; }
 
-    .btn-primary:hover {
-      background-color: var(--accent-hover);
-      transform: translateY(-1px);
-    }
+    .about-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 2.25rem; align-items: start; }
+    .about-text p { color: var(--text-secondary); margin-bottom: 1rem; }
 
-    .btn-secondary {
-      background-color: var(--surface);
-      color: var(--text-primary);
-      border: 1px solid var(--border);
-    }
-
-    .btn-secondary:hover {
-      background-color: var(--surface-hover);
-    }
-
-    /* Section Shared Styles */
-    section {
-      padding: 4.5rem 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    section:last-of-type {
-      border-bottom: none;
-    }
-
-    .section-header {
-      margin-bottom: 2.5rem;
-    }
-
-    .section-header h2 {
-      font-size: 1.85rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      margin-bottom: 0.5rem;
-    }
-
-    .section-header p {
-      color: var(--text-secondary);
-      font-size: 1rem;
-    }
-
-    /* About & Skills */
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1.3fr 1fr;
-      gap: 2.5rem;
-      align-items: start;
-    }
-
-    .about-text p {
-      color: var(--text-secondary);
-      margin-bottom: 1rem;
-    }
-
-    .skills-box {
+    .info-box, .skills-box {
       background-color: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 1.5rem;
     }
+    .info-box h3, .skills-box h3 { font-size: 1.05rem; margin-bottom: 1rem; }
+    .info-list { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+    .info-list li { color: var(--text-secondary); font-size: 0.92rem; }
+    .info-list strong { color: var(--text-primary); }
 
-    .skills-box h3 {
-      font-size: 1.05rem;
-      margin-bottom: 1rem;
-      color: var(--text-primary);
-    }
-
-    .skill-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-    }
-
+    .skill-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
     .tag {
       background-color: var(--bg);
       color: var(--text-secondary);
       border: 1px solid var(--border);
-      padding: 0.35rem 0.75rem;
+      padding: 0.3rem 0.7rem;
       border-radius: 6px;
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       font-weight: 500;
     }
 
-    /* Projects Grid */
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 1.5rem;
+    .achievements { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; }
+    .ach-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
     }
+    .ach-card h3 { font-size: 1.1rem; margin-bottom: 0.4rem; }
+    .ach-card .ach-meta { color: var(--accent); font-size: 0.82rem; font-weight: 600; margin-bottom: 0.6rem; }
+    .ach-card p { color: var(--text-secondary); font-size: 0.92rem; }
 
+    .courses { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; }
+    .course-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .course-card h3 { font-size: 1.05rem; }
+    .course-card .course-org { color: var(--accent); font-size: 0.82rem; font-weight: 600; }
+    .course-card p { color: var(--text-secondary); font-size: 0.9rem; }
+
+    .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.4rem; }
     .project-card {
       background-color: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 1.75rem;
+      padding: 1.6rem;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       transition: transform 0.2s ease, border-color 0.2s ease;
     }
+    .project-card:hover { transform: translateY(-3px); border-color: var(--accent); }
+    .project-type { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); font-weight: 700; margin-bottom: 0.4rem; }
+    .project-card h3 { font-size: 1.15rem; margin-bottom: 0.6rem; }
+    .project-card p { color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1.2rem; flex-grow: 1; }
+    .project-tech { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1.2rem; }
+    .project-tech span { font-size: 0.78rem; color: var(--text-secondary); background-color: rgba(15, 23, 42, 0.6); padding: 0.2rem 0.55rem; border-radius: 4px; }
+    .project-links { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .project-links a { color: var(--accent); font-size: 0.88rem; font-weight: 600; }
+    .project-links a:hover { text-decoration: underline; }
 
-    .project-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--accent);
-    }
-
-    .project-type {
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--accent);
-      font-weight: 700;
-      margin-bottom: 0.5rem;
-    }
-
-    .project-card h3 {
-      font-size: 1.25rem;
-      margin-bottom: 0.75rem;
-    }
-
-    .project-card p {
-      color: var(--text-secondary);
-      font-size: 0.95rem;
-      margin-bottom: 1.5rem;
-    }
-
-    .project-tech {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      margin-bottom: 1.5rem;
-    }
-
-    .project-tech span {
-      font-size: 0.8rem;
-      color: var(--text-secondary);
-      background-color: rgba(15, 23, 42, 0.6);
-      padding: 0.25rem 0.6rem;
-      border-radius: 4px;
-    }
-
-    .project-links {
-      display: flex;
-      gap: 1.25rem;
-      font-size: 0.9rem;
-      font-weight: 600;
-    }
-
-    .project-links a {
-      color: var(--accent);
-      transition: color 0.2s ease;
-    }
-
-    .project-links a:hover {
-      color: var(--accent-hover);
-      text-decoration: underline;
-    }
-
-    /* Contact Section */
     .contact-card {
       background-color: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 2.5rem;
+      padding: 2.25rem;
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 2rem;
       align-items: center;
     }
+    .contact-info h3 { font-size: 1.4rem; margin-bottom: 0.6rem; }
+    .contact-info p { color: var(--text-secondary); margin-bottom: 1.4rem; }
+    .contact-details { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; }
+    .contact-details li { display: flex; align-items: center; gap: 0.6rem; color: var(--text-secondary); font-size: 0.92rem; flex-wrap: wrap; }
+    .contact-details strong { color: var(--text-primary); min-width: 70px; }
+    .contact-details a { color: var(--accent); }
+    .contact-details a:hover { text-decoration: underline; }
 
-    .contact-info h3 {
-      font-size: 1.5rem;
-      margin-bottom: 0.75rem;
-    }
-
-    .contact-info p {
-      color: var(--text-secondary);
-      margin-bottom: 1.5rem;
-    }
-
-    .contact-details {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 0.85rem;
-    }
-
-    .contact-details li {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      color: var(--text-secondary);
-      font-size: 0.95rem;
-    }
-
-    .contact-details strong {
-      color: var(--text-primary);
-      min-width: 80px;
-    }
-
-    .contact-details a {
-      color: var(--accent);
-    }
-
-    .contact-details a:hover {
-      text-decoration: underline;
-    }
-
-    .contact-form {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-    }
-
-    .form-group input,
-    .form-group textarea {
+    .contact-form { display: flex; flex-direction: column; gap: 0.9rem; }
+    .form-group input, .form-group textarea {
       width: 100%;
-      padding: 0.8rem 1rem;
+      padding: 0.75rem 1rem;
       border-radius: 8px;
       border: 1px solid var(--border);
       background-color: var(--bg);
       color: var(--text-primary);
       font-family: inherit;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
     }
+    .form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--accent); }
 
-    .form-group input:focus,
-    .form-group textarea:focus {
-      outline: none;
-      border-color: var(--accent);
-    }
-
-    /* Footer */
     footer {
       border-top: 1px solid var(--border);
       padding: 2rem 1.5rem;
@@ -396,26 +223,21 @@
     }
 
     @media (max-width: 768px) {
-      .about-grid,
-      .contact-card {
-        grid-template-columns: 1fr;
-      }
-
-      nav ul {
-        gap: 1.25rem;
-      }
+      .about-grid, .contact-card { grid-template-columns: 1fr; }
+      nav ul { gap: 1rem; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Navigation -->
   <header>
     <div class="nav-container">
       <a href="#" class="logo">Harshit<span>.</span></a>
       <nav>
         <ul>
           <li><a href="#about">About</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#courses">Courses</a></li>
           <li><a href="#projects">Apps &amp; Websites</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -424,12 +246,11 @@
   </header>
 
   <main>
-    <!-- Hero Section -->
     <section class="hero" id="home">
-      <div class="badge">Software Developer &amp; Product Builder</div>
-      <h1>Hi, I'm <span>Harshit Kumar</span>.<br />I build clean, reliable apps &amp; websites.</h1>
+      <div class="badge">Developer &amp; Founder</div>
+      <h1>Hi, I'm <span>Harshit Kumar</span>.<br />I build apps, websites and AI systems.</h1>
       <p>
-        I design and develop responsive web platforms and cross-platform applications focused on performance, intuitive user experience, and maintainable code.
+        First-year undergrad at Delhi Technological University (DTU). I work across machine learning, full-stack web and cross-platform mobile apps, and co-founded Fly High Local, a software studio for local brands.
       </p>
       <div class="cta-group">
         <a href="#projects" class="btn btn-primary">Explore My Work</a>
@@ -437,128 +258,318 @@
       </div>
     </section>
 
-    <!-- About Section -->
     <section id="about">
       <div class="section-header">
         <h2>About Me</h2>
-        <p>Background, focus areas, and core technologies.</p>
+        <p>Background, focus areas and core technologies.</p>
       </div>
       <div class="about-grid">
         <div class="about-text">
           <p>
-            I am a developer passionate about turning ideas into functional digital products. From lightweight productivity apps to full-featured web platforms, I focus on writing clean architecture and crafting interfaces that feel effortless to use.
+            I am a developer who turns ideas into working digital products. From a low-memory image classifier built from scratch in NumPy to real-time chat apps and study planners, I care about clean architecture and interfaces that feel effortless.
           </p>
           <p>
-            Whether working on frontend interfaces, backend APIs, or mobile experiences, I prioritize speed, accessibility, and real-world usability.
+            I work across frontend, backend and mobile, and I lead software development at Fly High Local, where we ship websites and apps for local businesses.
           </p>
         </div>
         <div class="skills-box">
           <h3>Core Stack &amp; Tools</h3>
           <div class="skill-tags">
-            <span class="tag">HTML5 &amp; CSS3</span>
+            <span class="tag">Python</span>
             <span class="tag">JavaScript / TypeScript</span>
+            <span class="tag">Dart / Flutter</span>
+            <span class="tag">HTML5 &amp; CSS3</span>
             <span class="tag">React &amp; Next.js</span>
-            <span class="tag">Node.js</span>
-            <span class="tag">Flutter / React Native</span>
-            <span class="tag">REST APIs</span>
+            <span class="tag">Node.js / Express</span>
+            <span class="tag">FastAPI / Flask</span>
+            <span class="tag">Firebase &amp; Supabase</span>
+            <span class="tag">NumPy / ML from scratch</span>
             <span class="tag">Git &amp; GitHub</span>
-            <span class="tag">UI/UX Design</span>
+            <span class="tag">Docker</span>
+            <span class="tag">SQL / PostgreSQL</span>
           </div>
+        </div>
+      </div>
+      <div style="margin-top:1.5rem;">
+        <div class="info-box">
+          <h3>Quick Facts</h3>
+          <ul class="info-list">
+            <li><strong>Education:</strong> B.Tech, Delhi Technological University (DTU) — 1st year</li>
+            <li><strong>Focus:</strong> Machine Learning, Full-Stack Development</li>
+            <li><strong>Location:</strong> Delhi / Gurugram, India</li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/harshit2k9" target="_blank" rel="noopener">github.com/harshit2k9</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/harshit-hustle-code/" target="_blank" rel="noopener">linkedin.com/in/harshit-hustle-code</a></li>
+            <li><strong>Public repos:</strong> 17 on GitHub</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- Projects Section -->
+    <section id="achievements">
+      <div class="section-header">
+        <h2>Achievements</h2>
+        <p>Milestones, roles and recognitions.</p>
+      </div>
+      <div class="achievements">
+        <div class="ach-card">
+          <div class="ach-meta">Co-Founder &amp; Head of Software Development</div>
+          <h3>Fly High Local</h3>
+          <p>Co-founded a software studio that builds websites, mobile apps and online order systems for local brands. I lead all software development.</p>
+        </div>
+        <div class="ach-card">
+          <div class="ach-meta">Smart India Hackathon 2026</div>
+          <h3>Doc-Vault (SIH26190)</h3>
+          <p>Built a secure digital document management system for legal and investigation documents (Blockchain &amp; Cybersecurity track).</p>
+        </div>
+        <div class="ach-card">
+          <div class="ach-meta">B.Tech Project, DTU</div>
+          <h3>Light Engine AI</h3>
+          <p>Framework-free ML pipeline in pure NumPy with ~91-95% memory reduction, supervised by Prof. Sangita Kansal and Ms. Anju Kansal.</p>
+        </div>
+        <div class="ach-card">
+          <div class="ach-meta">Open Source</div>
+          <h3>17 Public Repositories</h3>
+          <p>Published projects spanning ML, web apps, mobile apps, games and developer tools on GitHub.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="courses">
+      <div class="section-header">
+        <h2>Courses &amp; Certifications</h2>
+        <p>Formal coursework and verified certificates.</p>
+      </div>
+      <div class="courses">
+        <div class="course-card">
+          <div class="course-org">Harvard University (edX) · CS50x</div>
+          <h3>Introduction to Computer Science</h3>
+          <p>Foundations of computer science: algorithms, data structures, memory, web and more.</p>
+        </div>
+        <div class="course-card">
+          <div class="course-org">Harvard University (edX) · CS50P</div>
+          <h3>Introduction to Python Programming</h3>
+          <p>Python fundamentals, functions, exceptions, file I/O, regular expressions and OOP.</p>
+        </div>
+        <div class="course-card">
+          <div class="course-org">Delhi Technological University</div>
+          <h3>B.Tech Undergraduate Studies</h3>
+          <p>First-year engineering coursework with focus on ML and full-stack development.</p>
+        </div>
+      </div>
+    </section>
+
     <section id="projects">
       <div class="section-header">
         <h2>Apps &amp; Websites</h2>
-        <p>Selected applications and web platforms created by Harshit Kumar. <em>(Replace placeholder links and descriptions with your live URLs.)</em></p>
+        <p>All my websites and applications with live links. Mobile apps ship as APKs on request.</p>
       </div>
 
-      <div class="projects-grid">
-        <!-- Project 1 -->
+      <h3 style="margin:0 0 1rem; font-size:1.15rem;">Websites &amp; Web Apps</h3>
+      <div class="projects-grid" style="margin-bottom:2.5rem;">
+        <article class="project-card">
+          <div>
+            <div class="project-type">Website / Studio</div>
+            <h3>Fly High Local</h3>
+            <p>Professional websites, apps and online order systems for local brands. I co-founded it and lead software development.</p>
+            <div class="project-tech"><span>Web</span><span>Apps</span><span>Local Brands</span></div>
+          </div>
+          <div class="project-links">
+            <a href="https://flyhighlocal.qd.je/" target="_blank" rel="noopener">Live Website &rarr;</a>
+          </div>
+        </article>
+
         <article class="project-card">
           <div>
             <div class="project-type">Web Application</div>
-            <h3>TaskFlow Pro</h3>
-            <p>
-              A streamlined project and task management web app featuring real-time board updates, deadline reminders, and team workspace organization.
-            </p>
-            <div class="project-tech">
-              <span>React</span>
-              <span>TypeScript</span>
-              <span>Node.js</span>
-            </div>
+            <h3>Shoot The Enemy</h3>
+            <p>Browser-based arcade shooter built from scratch in vanilla JS and HTML5 Canvas with pixel-perfect collision detection.</p>
+            <div class="project-tech"><span>JavaScript</span><span>HTML5 Canvas</span></div>
           </div>
           <div class="project-links">
-            <a href="https://example.com" target="_blank" rel="noopener">Live Website &rarr;</a>
-            <a href="https://github.com" target="_blank" rel="noopener">Source Code</a>
+            <a href="https://harshit2k9.github.io/Shoot-The-Enemy-2D-Game-Collision-Engine/" target="_blank" rel="noopener">Live Demo &rarr;</a>
+            <a href="https://github.com/harshit2k9/Shoot-The-Enemy-2D-Game-Collision-Engine" target="_blank" rel="noopener">Source Code</a>
           </div>
         </article>
 
-        <!-- Project 2 -->
         <article class="project-card">
           <div>
-            <div class="project-type">Mobile App</div>
-            <h3>PulseFit Tracker</h3>
-            <p>
-              A cross-platform fitness and habit-tracking mobile application with offline logging, streak analytics, and customizable daily routines.
-            </p>
-            <div class="project-tech">
-              <span>Flutter</span>
-              <span>Dart</span>
-              <span>Firebase</span>
-            </div>
+            <div class="project-type">Web Application</div>
+            <h3>Monty Hall Paradox Simulator</h3>
+            <p>Interactive simulator exploring the Monty Hall problem.</p>
+            <div class="project-tech"><span>JavaScript</span><span>HTML5</span></div>
           </div>
           <div class="project-links">
-            <a href="https://example.com" target="_blank" rel="noopener">App Store / Play Store &rarr;</a>
-            <a href="https://github.com" target="_blank" rel="noopener">Details</a>
+            <a href="https://harshit2k9.github.io/Monty-Hall-Paradox-Simulator/" target="_blank" rel="noopener">Live Demo &rarr;</a>
+            <a href="https://github.com/harshit2k9/Monty-Hall-Paradox-Simulator" target="_blank" rel="noopener">Source Code</a>
           </div>
         </article>
 
-        <!-- Project 3 -->
         <article class="project-card">
           <div>
-            <div class="project-type">Website &amp; Platform</div>
-            <h3>DevNotes Hub</h3>
-            <p>
-              A fast, markdown-powered documentation and technical blogging platform built for developers to publish searchable guides and snippets.
-            </p>
-            <div class="project-tech">
-              <span>Next.js</span>
-              <span>Tailwind CSS</span>
-              <span>Markdown</span>
-            </div>
+            <div class="project-type">Web Application</div>
+            <h3>Newszzz</h3>
+            <p>News aggregator and reader application.</p>
+            <div class="project-tech"><span>HTML</span><span>JavaScript</span></div>
           </div>
           <div class="project-links">
-            <a href="https://example.com" target="_blank" rel="noopener">Visit Site &rarr;</a>
-            <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://replit.com/@harshit2k9/Newszzz" target="_blank" rel="noopener">Live on Replit &rarr;</a>
+            <a href="https://github.com/harshit2k9/Newszzz" target="_blank" rel="noopener">Source Code</a>
           </div>
         </article>
 
-        <!-- Project 4 -->
         <article class="project-card">
           <div>
-            <div class="project-type">Utility App</div>
-            <h3>QuickInvoice Web</h3>
-            <p>
-              A browser-based invoice generator for freelancers and small businesses with instant PDF export, tax calculation, and client presets.
-            </p>
-            <div class="project-tech">
-              <span>JavaScript</span>
-              <span>HTML5</span>
-              <span>CSS3</span>
-            </div>
+            <div class="project-type">Web Dashboard</div>
+            <h3>Light Engine AI</h3>
+            <p>Low-memory image classification system with an interactive web dashboard showing predictions, probabilities and model metrics.</p>
+            <div class="project-tech"><span>Python</span><span>NumPy</span><span>Flask</span></div>
           </div>
           <div class="project-links">
-            <a href="https://example.com" target="_blank" rel="noopener">Launch App &rarr;</a>
-            <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://github.com/harshit2k9/LightEngine-AI" target="_blank" rel="noopener">Source Code</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-type">Web Platform</div>
+            <h3>Campus-Eco</h3>
+            <p>Pure-software campus carbon and energy audit platform with real-time telemetry, anomaly detection and gamified conservation.</p>
+            <div class="project-tech"><span>React</span><span>TypeScript</span><span>Vite</span></div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/harshit2k9/Campus-Eco" target="_blank" rel="noopener">Source Code</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-type">Web Platform</div>
+            <h3>Doc-Vault</h3>
+            <p>Secure digital document management system for legal and investigation documents (SIH 2026, Blockchain &amp; Cybersecurity).</p>
+            <div class="project-tech"><span>FastAPI</span><span>React</span><span>PostgreSQL</span></div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/harshit2k9/Doc-Vault" target="_blank" rel="noopener">Source Code</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-type">Web Application</div>
+            <h3>Unsearch</h3>
+            <p>Image search engine built with HTML and JavaScript.</p>
+            <div class="project-tech"><span>HTML</span><span>JavaScript</span></div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/harshit2k9/Unsearch" target="_blank" rel="noopener">Source Code</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-type">Web Application</div>
+            <h3>MaskChecker</h3>
+            <p>AI model that detects whether a person is wearing a mask.</p>
+            <div class="project-tech"><span>HTML</span><span>AI / ML</span></div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/harshit2k9/MaskChecker" target="_blank" rel="noopener">Source Code</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-type">Web Application</div>
+            <h3>Tic-Tac-Toe AI Engine</h3>
+            <p>Unbeatable Tic-Tac-Toe AI built with the Minimax algorithm.</p>
+            <div class="project-tech"><span>JavaScript</span></div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/harshit2k9/Tic-Tac-Toe-AI-Engine" target="_blank" rel="noopener">Source Code</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-type">Web Application</div>
+            <h3>Typing Speed Test</h3>
+            <p>Typing speed calculator web app.</p>
+            <div class="project-tech"><span>JavaScript</span></div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/harshit2k9/TypingSpeedTest" target="_blank" rel="noopener">Source Code</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-type">Web Application</div>
+            <h3>Real-Time Weather App</h3>
+            <p>Real-time weather application built in Python.</p>
+            <div class="project-tech"><span>Python</span></div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/harshit2k9/Real-Time-Weather-App" target="_blank" rel="noopener">Source Code</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-type">Web Application</div>
+            <h3>Chatoid</h3>
+            <p>Real-time text chat application using Firebase as the database.</p>
+            <div class="project-tech"><span>HTML</span><span>Firebase</span></div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/harshit2k9/Chatoid-Real-Time-Communication-Hub" target="_blank" rel="noopener">Source Code</a>
+          </div>
+        </article>
+      </div>
+
+      <h3 style="margin:0 0 1rem; font-size:1.15rem;">Mobile Apps (Android)</h3>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div>
+            <div class="project-type">Mobile App · Flutter</div>
+            <h3>Padhora</h3>
+            <p>Native Android study planner with automated alarms, points, leaderboards, chat, notes and offline sync on a Supabase backend.</p>
+            <div class="project-tech"><span>Flutter</span><span>Dart</span><span>Supabase</span></div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/harshit2k9/Padhora" target="_blank" rel="noopener">Source Code</a>
+            <a href="https://github.com/harshit2k9/Padhora/releases" target="_blank" rel="noopener">Download APK</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-type">Mobile App · Flutter</div>
+            <h3>Shinakht</h3>
+            <p>Elderly safety app with patient and caregiver modes on Firebase: SOS, live location, geofencing and reminders.</p>
+            <div class="project-tech"><span>Flutter</span><span>Firebase</span><span>Python</span></div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/harshit2k9/Shinakht_An_Identity" target="_blank" rel="noopener">Source Code</a>
+            <a href="https://github.com/harshit2k9/Shinakht_An_Identity/releases" target="_blank" rel="noopener">Download APK</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-type">Mobile App + Web · Flutter</div>
+            <h3>Fund MF</h3>
+            <p>Portfolio tracker for mutual fund investors: CAMS statement parsing, live NAVs, holdings and transactions, with an admin panel.</p>
+            <div class="project-tech"><span>Flutter</span><span>Firebase</span><span>Node.js</span></div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/harshit2k9/fundmf" target="_blank" rel="noopener">Source Code</a>
+            <a href="https://github.com/harshit2k9/fundmf/releases" target="_blank" rel="noopener">Download APK</a>
+            <a href="https://github.com/harshit2k9/fundmf-website" target="_blank" rel="noopener">Web Companion</a>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- Contact Section -->
     <section id="contact">
       <div class="section-header">
         <h2>Contact</h2>
@@ -568,18 +579,16 @@
       <div class="contact-card">
         <div class="contact-info">
           <h3>Let's Connect</h3>
-          <p>
-            Feel free to send a message using the form or reach out through email and social profiles below.
-          </p>
+          <p>Send a message using the form or reach out through email and social profiles below.</p>
           <ul class="contact-details">
-            <li><strong>Email:</strong> <a href="mailto:harshit.kumar@example.com">harshit.kumar@example.com</a></li>
-            <li><strong>GitHub:</strong> <a href="https://github.com/harshitkumar" target="_blank" rel="noopener">github.com/harshitkumar</a></li>
-            <li><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/harshitkumar" target="_blank" rel="noopener">linkedin.com/in/harshitkumar</a></li>
-            <li><strong>Location:</strong> India</li>
+            <li><strong>Email:</strong> <a href="mailto:harshit2k9@gmail.com">harshit2k9@gmail.com</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/harshit2k9" target="_blank" rel="noopener">github.com/harshit2k9</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/harshit-hustle-code/" target="_blank" rel="noopener">linkedin.com/in/harshit-hustle-code</a></li>
+            <li><strong>Location:</strong> Delhi / Gurugram, India</li>
           </ul>
         </div>
 
-        <form class="contact-form" action="mailto:harshit.kumar@example.com" method="post" enctype="text/plain">
+        <form class="contact-form" action="mailto:harshit2k9@gmail.com" method="post" enctype="text/plain">
           <div class="form-group">
             <input type="text" name="name" placeholder="Your Name" required />
           </div>
@@ -604,4 +613,3 @@
   </script>
 </body>
 </html>
-Processed and analyzed in code
