@@ -20,6 +20,10 @@ The `.github/workflows/pages.yml` workflow publishes the repository root to GitH
 
 In repository settings, configure **Settings → Pages → Build and deployment → Source → GitHub Actions**. The workflow uses the official Pages artifact/deployment actions and does not require deployment secrets.
 
+## Operations guide
+
+See [DEPLOYMENT_AND_MANUAL_ACTIONS.md](DEPLOYMENT_AND_MANUAL_ACTIONS.md) for the repository-by-repository deployment status, manual GitHub Pages setup, backend configuration, security checks and verification steps.
+
 ## Content maintenance
 
 - Keep project descriptions aligned with the current implementation and distinguish prototypes from production systems.
