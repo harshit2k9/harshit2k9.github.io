@@ -208,6 +208,8 @@
         bottom.appendChild(stack);
         if (project.demo) {
           const demo = document.createElement("a"); demo.className = "project-link"; demo.href = project.demo; demo.target = "_blank"; demo.rel = "noopener noreferrer"; demo.textContent = "Live demo ↗"; bottom.appendChild(demo);
+        } else if (project.pagesSetup) {
+          const setup = document.createElement("a"); setup.className = "project-link"; setup.href = "https://github.com/harshit2k9/" + project.repo + "/settings/pages"; setup.target = "_blank"; setup.rel = "noopener noreferrer"; setup.textContent = "Enable Pages ↗"; bottom.appendChild(setup);
         }
         if (project.url) {
           const link = document.createElement("a"); link.className = "project-link"; link.href = project.url; link.target = "_blank"; link.rel = "noopener noreferrer"; link.textContent = "Source ↗"; bottom.appendChild(link);
