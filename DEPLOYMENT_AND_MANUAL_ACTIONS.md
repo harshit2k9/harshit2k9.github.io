@@ -6,14 +6,13 @@ This guide accompanies the central portfolio: https://harshit2k9.github.io/
 
 ## 1. What has already been committed and pushed
 
-The following seven public repositories now contain `.github/workflows/pages.yml`. Each workflow deploys the repository root to GitHub Pages when `main` changes and can also be started manually.
+The following six public repositories now contain `.github/workflows/pages.yml`. Each workflow deploys the repository root to GitHub Pages when `main` changes and can also be started manually.
 
 | Repository | Workflow commit | First run result | Next action |
 |---|---|---|---|
 | [Chatoid](https://github.com/harshit2k9/Chatoid-Real-Time-Communication-Hub) | `924595d` | Success | Verify Firebase runtime configuration and access rules. |
 | [MaskChecker](https://github.com/harshit2k9/MaskChecker) | `1da4706` | Failed at Configure GitHub Pages | Enable Pages in Settings, then rerun. |
 | [Monty Hall Simulator](https://github.com/harshit2k9/Monty-Hall-Paradox-Simulator) | `b864ee9` | Success | Open the published site and test it. |
-| [Shoot The Enemy](https://github.com/harshit2k9/Shoot-The-Enemy-2D-Game-Collision-Engine) | `3f6ffd8` | Success | Check the site and asset paths. |
 | [Tic-Tac-Toe AI Engine](https://github.com/harshit2k9/Tic-Tac-Toe-AI-Engine) | `48a2b79` | Success | Open the published site and test the AI. |
 | [Typing Speed Test](https://github.com/harshit2k9/TypingSpeedTest) | `79c95d4` | Success | Open the published site and test typing/session reset. |
 | [UnSearch](https://github.com/harshit2k9/Unsearch) | `b0718d1` | Failed at Configure GitHub Pages | Enable Pages in Settings, then rerun. |
@@ -240,7 +239,6 @@ Once located:
 | `TypingSpeedTest` | Verify the deployed page, timer accuracy, WPM calculation, punctuation handling and reset. |
 | `Monty-Hall-Paradox-Simulator` | Verify stay/switch logic and compare large-run empirical outcomes with theoretical probabilities. |
 | `Tic-Tac-Toe-AI-Engine` | Test minimax decisions, terminal states, draws and mobile input. |
-| `Shoot-The-Enemy-2D-Game-Collision-Engine` | Verify asset loading, canvas scaling, collision behaviour, score updates and restart. |
 | `Unsearch` | Complete Pages setup; verify Unsplash key restrictions, pagination, loading states and API errors. |
 | `MaskChecker` | Complete Pages setup; verify model loading, camera permission and image-upload behaviour. |
 | `Chatoid-Real-Time-Communication-Hub` | Verify Firebase config, Authentication, Firestore Rules, room membership and authorization. |
