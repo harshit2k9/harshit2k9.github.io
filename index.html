@@ -1,615 +1,222 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Harshit Kumar | Developer, Founder &amp; Builder</title>
-  <meta name="description" content="Profile of Harshit Kumar — DTU undergrad, full-stack and ML developer, co-founder of Fly High Local. Apps, websites, achievements and courses." />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="Harshit Kumar — software developer building across machine learning, full-stack engineering, mobile apps and data-driven products.">
+  <meta property="og:title" content="Harshit Kumar | Software Developer">
+  <meta property="og:description" content="Selected work across machine learning, full-stack engineering, mobile apps and developer tools.">
+  <meta property="og:type" content="website">
+  <title>Harshit Kumar — Software Developer</title>
   <style>
-    :root {
-      --bg: #0f172a;
-      --surface: #1e293b;
-      --surface-hover: #273549;
-      --text-primary: #f8fafc;
-      --text-secondary: #94a3b8;
-      --accent: #38bdf8;
-      --accent-hover: #0ea5e9;
-      --border: #334155;
-      --radius: 12px;
-      --max-width: 1080px;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-      background-color: var(--bg);
-      color: var(--text-primary);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a { color: inherit; text-decoration: none; }
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background-color: rgba(15, 23, 42, 0.85);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .nav-container {
-      max-width: var(--max-width);
-      margin: 0 auto;
-      padding: 1rem 1.5rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .logo { font-size: 1.25rem; font-weight: 700; letter-spacing: -0.02em; }
-    .logo span { color: var(--accent); }
-
-    nav ul { list-style: none; display: flex; gap: 1.5rem; flex-wrap: wrap; }
-    nav a { color: var(--text-secondary); font-size: 0.9rem; font-weight: 500; transition: color 0.2s ease; }
-    nav a:hover { color: var(--accent); }
-
-    main { max-width: var(--max-width); margin: 0 auto; padding: 0 1.5rem; }
-
-    section { padding: 4rem 0; border-bottom: 1px solid var(--border); }
-    section:last-of-type { border-bottom: none; }
-
-    .hero { padding: 5rem 0 3.5rem; border-bottom: 1px solid var(--border); }
-
-    .badge {
-      display: inline-block;
-      background-color: rgba(56, 189, 248, 0.1);
-      color: var(--accent);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      padding: 0.35rem 0.85rem;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 1.5rem;
-    }
-
-    .hero h1 {
-      font-size: clamp(2rem, 5vw, 3.25rem);
-      font-weight: 800;
-      line-height: 1.15;
-      letter-spacing: -0.03em;
-      margin-bottom: 1.25rem;
-    }
-    .hero h1 span { color: var(--accent); }
-
-    .hero p { font-size: 1.1rem; color: var(--text-secondary); max-width: 720px; margin-bottom: 2rem; }
-
-    .cta-group { display: flex; flex-wrap: wrap; gap: 1rem; }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 0.7rem 1.4rem;
-      border-radius: 8px;
-      font-weight: 600;
-      font-size: 0.92rem;
-      transition: all 0.2s ease;
-      cursor: pointer;
-      border: 1px solid transparent;
-    }
-    .btn-primary { background-color: var(--accent); color: #0f172a; }
-    .btn-primary:hover { background-color: var(--accent-hover); transform: translateY(-1px); }
-    .btn-secondary { background-color: var(--surface); color: var(--text-primary); border-color: var(--border); }
-    .btn-secondary:hover { background-color: var(--surface-hover); }
-    .btn-small { padding: 0.45rem 0.9rem; font-size: 0.82rem; }
-
-    .section-header { margin-bottom: 2rem; }
-    .section-header h2 { font-size: 1.75rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 0.4rem; }
-    .section-header p { color: var(--text-secondary); font-size: 0.95rem; }
-
-    .about-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 2.25rem; align-items: start; }
-    .about-text p { color: var(--text-secondary); margin-bottom: 1rem; }
-
-    .info-box, .skills-box {
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.5rem;
-    }
-    .info-box h3, .skills-box h3 { font-size: 1.05rem; margin-bottom: 1rem; }
-    .info-list { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
-    .info-list li { color: var(--text-secondary); font-size: 0.92rem; }
-    .info-list strong { color: var(--text-primary); }
-
-    .skill-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-    .tag {
-      background-color: var(--bg);
-      color: var(--text-secondary);
-      border: 1px solid var(--border);
-      padding: 0.3rem 0.7rem;
-      border-radius: 6px;
-      font-size: 0.82rem;
-      font-weight: 500;
-    }
-
-    .achievements { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; }
-    .ach-card {
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.5rem;
-    }
-    .ach-card h3 { font-size: 1.1rem; margin-bottom: 0.4rem; }
-    .ach-card .ach-meta { color: var(--accent); font-size: 0.82rem; font-weight: 600; margin-bottom: 0.6rem; }
-    .ach-card p { color: var(--text-secondary); font-size: 0.92rem; }
-
-    .courses { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; }
-    .course-card {
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.5rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.4rem;
-    }
-    .course-card h3 { font-size: 1.05rem; }
-    .course-card .course-org { color: var(--accent); font-size: 0.82rem; font-weight: 600; }
-    .course-card p { color: var(--text-secondary); font-size: 0.9rem; }
-
-    .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.4rem; }
-    .project-card {
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.6rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: transform 0.2s ease, border-color 0.2s ease;
-    }
-    .project-card:hover { transform: translateY(-3px); border-color: var(--accent); }
-    .project-type { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); font-weight: 700; margin-bottom: 0.4rem; }
-    .project-card h3 { font-size: 1.15rem; margin-bottom: 0.6rem; }
-    .project-card p { color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1.2rem; flex-grow: 1; }
-    .project-tech { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1.2rem; }
-    .project-tech span { font-size: 0.78rem; color: var(--text-secondary); background-color: rgba(15, 23, 42, 0.6); padding: 0.2rem 0.55rem; border-radius: 4px; }
-    .project-links { display: flex; flex-wrap: wrap; gap: 0.75rem; }
-    .project-links a { color: var(--accent); font-size: 0.88rem; font-weight: 600; }
-    .project-links a:hover { text-decoration: underline; }
-
-    .contact-card {
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 2.25rem;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 2rem;
-      align-items: center;
-    }
-    .contact-info h3 { font-size: 1.4rem; margin-bottom: 0.6rem; }
-    .contact-info p { color: var(--text-secondary); margin-bottom: 1.4rem; }
-    .contact-details { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; }
-    .contact-details li { display: flex; align-items: center; gap: 0.6rem; color: var(--text-secondary); font-size: 0.92rem; flex-wrap: wrap; }
-    .contact-details strong { color: var(--text-primary); min-width: 70px; }
-    .contact-details a { color: var(--accent); }
-    .contact-details a:hover { text-decoration: underline; }
-
-    .contact-form { display: flex; flex-direction: column; gap: 0.9rem; }
-    .form-group input, .form-group textarea {
-      width: 100%;
-      padding: 0.75rem 1rem;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background-color: var(--bg);
-      color: var(--text-primary);
-      font-family: inherit;
-      font-size: 0.92rem;
-    }
-    .form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--accent); }
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 2rem 1.5rem;
-      text-align: center;
-      color: var(--text-secondary);
-      font-size: 0.9rem;
-    }
-
-    @media (max-width: 768px) {
-      .about-grid, .contact-card { grid-template-columns: 1fr; }
-      nav ul { gap: 1rem; }
-    }
+    :root{color-scheme:dark;--bg:#090d18;--panel:#111827;--panel2:#151f31;--text:#eef3ff;--muted:#9aa9c2;--line:#26344b;--accent:#8be9fd;--accent2:#b8a1ff;--green:#a8f0c6;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 12% 0%,rgba(87,108,255,.14),transparent 34rem),radial-gradient(ellipse at 90% 15%,rgba(57,208,190,.09),transparent 32rem),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}.wrap{width:min(calc(100% - 40px),var(--max));margin:auto}
+    .topbar{position:sticky;top:0;z-index:10;background:rgba(9,13,24,.82);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.07)}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:-.04em;font-size:1.1rem}.brand span{color:var(--accent)}
+    .navlinks{display:flex;gap:24px;align-items:center;color:var(--muted);font-size:.9rem}.navlinks a:hover{color:var(--text)}
+    .hero{padding:100px 0 82px;display:grid;grid-template-columns:1.35fr .65fr;gap:56px;align-items:center}.eyebrow{color:var(--accent);font-size:.78rem;text-transform:uppercase;letter-spacing:.18em;font-weight:800}
+    h1{font-size:clamp(2.8rem,7vw,5.6rem);line-height:1.02;letter-spacing:-.065em;margin:18px 0 22px;max-width:850px}h1 em{font-style:normal;color:var(--accent)}
+    .lede{color:var(--muted);font-size:1.12rem;max-width:690px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:999px;padding:11px 18px;font-weight:700;font-size:.9rem;transition:.2s}.btn.primary{background:var(--accent);color:#07121b;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}
+    .hero-card{border:1px solid var(--line);border-radius:24px;background:linear-gradient(150deg,rgba(21,31,49,.95),rgba(11,17,29,.95));padding:26px;box-shadow:0 24px 80px rgba(0,0,0,.22)}
+    .hero-card .monogram{font-size:3.4rem;line-height:1;font-weight:900;letter-spacing:-.08em;color:var(--accent)}.hero-card h2{font-size:1.05rem;margin:18px 0 4px}.hero-card p{margin:0;color:var(--muted);font-size:.9rem}
+    .quickfacts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}.quickfacts div{padding-top:12px;border-top:1px solid var(--line)}.quickfacts strong{display:block;font-size:1.25rem}.quickfacts span{font-size:.76rem;color:var(--muted)}
+    section{padding:54px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:24px}.kicker{color:var(--accent2);font-size:.76rem;text-transform:uppercase;letter-spacing:.16em;font-weight:800}
+    h2.section-title{font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.05em;line-height:1.1;margin:8px 0 0}.section-note{color:var(--muted);max-width:500px;font-size:.92rem}
+    .feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{min-height:220px;padding:23px;border-radius:20px;background:linear-gradient(150deg,var(--panel2),var(--panel));border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between}
+    .feature .label{color:var(--accent);font-size:.72rem;text-transform:uppercase;letter-spacing:.13em;font-weight:800}.feature h3{font-size:1.28rem;letter-spacing:-.035em;margin:12px 0 8px}.feature p{margin:0;color:var(--muted);font-size:.9rem}.feature a{margin-top:20px;font-weight:700;font-size:.86rem;color:var(--accent)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.about-card{border:1px solid var(--line);border-radius:20px;background:rgba(17,24,39,.75);padding:26px}.about-card p{margin:0;color:var(--muted)}.about-card h3{margin:0 0 12px;font-size:1.08rem}
+    .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}.chip{padding:6px 11px;border:1px solid var(--line);border-radius:999px;color:#c9d5e9;font-size:.8rem;background:rgba(255,255,255,.025)}
+    .toolbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:24px 0 18px}.search{flex:1;min-width:220px;background:#0e1625;border:1px solid var(--line);border-radius:12px;color:var(--text);padding:12px 14px;font:inherit;outline:none}.search:focus{border-color:var(--accent)}
+    .filters{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid var(--line);border-radius:999px;padding:8px 12px;background:transparent;color:var(--muted);font:inherit;font-size:.82rem;cursor:pointer}.filter[aria-pressed="true"]{background:rgba(139,233,253,.13);border-color:var(--accent);color:var(--accent)}
+    .project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.project{padding:20px;border:1px solid var(--line);border-radius:17px;background:rgba(17,24,39,.78);display:flex;flex-direction:column;min-height:228px;transition:.2s}.project:hover{transform:translateY(-3px);border-color:#48617f}
+    .project-top{display:flex;justify-content:space-between;gap:12px;align-items:center}.category{color:var(--accent2);font-size:.7rem;text-transform:uppercase;letter-spacing:.12em;font-weight:800}.visibility{font-size:.68rem;border:1px solid var(--line);color:var(--muted);padding:3px 8px;border-radius:999px;white-space:nowrap}
+    .project h3{font-size:1.05rem;line-height:1.3;margin:15px 0 8px;letter-spacing:-.02em}.project p{font-size:.85rem;color:var(--muted);margin:0 0 18px}.project-bottom{margin-top:auto;display:flex;justify-content:space-between;gap:12px;align-items:center}.stack{font-size:.72rem;color:#8e9db5}.project-link{font-size:.8rem;color:var(--accent);font-weight:800}.private-note{font-size:.76rem;color:#8e9db5}
+    .collab-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.collab{border:1px solid var(--line);border-radius:17px;background:rgba(17,24,39,.72);padding:22px}.collab h3{margin:0 0 8px}.collab p{color:var(--muted);margin:0 0 12px;font-size:.9rem}.collab a{color:var(--accent);font-weight:700;font-size:.86rem}
+    .contact{border:1px solid var(--line);border-radius:24px;background:linear-gradient(135deg,rgba(139,233,253,.1),rgba(184,161,255,.08));padding:32px;display:flex;align-items:center;justify-content:space-between;gap:30px}.contact p{color:var(--muted);margin:8px 0 0}.contact-links{display:flex;gap:10px;flex-wrap:wrap}
+    footer{padding:34px 0 50px;color:#77869e;font-size:.8rem;border-top:1px solid rgba(255,255,255,.07);margin-top:54px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .empty{grid-column:1/-1;color:var(--muted);padding:30px;text-align:center;border:1px dashed var(--line);border-radius:14px}
+    @media(max-width:900px){.hero{grid-template-columns:1fr;gap:28px;padding-top:75px}.hero-card{max-width:520px}.feature-grid,.project-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:640px){.wrap{width:min(calc(100% - 28px),var(--max))}.nav{height:auto;min-height:64px;align-items:flex-start;padding:16px 0}.navlinks{gap:12px;flex-wrap:wrap;justify-content:flex-end;font-size:.78rem}.hero{padding:64px 0 42px}section{padding:38px 0}.section-head{display:block}.feature-grid,.project-grid,.about-grid,.collab-grid{grid-template-columns:1fr}.contact{display:block;padding:24px}.contact-links{margin-top:20px}.quickfacts{grid-template-columns:1fr 1fr}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
   </style>
 </head>
 <body>
-
-  <header>
-    <div class="nav-container">
-      <a href="#" class="logo">Harshit<span>.</span></a>
-      <nav>
-        <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#achievements">Achievements</a></li>
-          <li><a href="#courses">Courses</a></li>
-          <li><a href="#projects">Apps &amp; Websites</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#home">Harshit<span>.</span></a>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="#work">Work</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#collaborations">Collaborations</a><a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
+  <main id="home" class="wrap">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Software Developer · Builder · Research-minded</div>
+        <h1>I turn ideas into <em>useful software.</em></h1>
+        <p class="lede">I’m Harshit Kumar, a Mathematics &amp; Computing undergraduate at Delhi Technological University. I build across full-stack engineering, machine learning, mobile applications and data-driven products—with a focus on practical systems, clear documentation and honest evaluation.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">Explore projects ↓</a>
+          <a class="btn" href="https://www.linkedin.com/in/harshit-hustle-code/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a class="btn" href="https://github.com/harshit2k9" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="Profile summary">
+        <div class="monogram">HK.</div>
+        <h2>Engineering across the stack</h2>
+        <p>From data pipelines and APIs to interfaces, mobile apps and experiments.</p>
+        <div class="quickfacts">
+          <div><strong>36</strong><span>Owned project repositories represented</span></div>
+          <div><strong>4</strong><span>Core areas of exploration</span></div>
+          <div><strong>DTU</strong><span>Mathematics &amp; Computing</span></div>
+          <div><strong>India</strong><span>Based in</span></div>
+        </div>
+      </aside>
+    </section>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="badge">Developer &amp; Founder</div>
-      <h1>Hi, I'm <span>Harshit Kumar</span>.<br />I build apps, websites and AI systems.</h1>
-      <p>
-        First-year undergrad at Delhi Technological University (DTU). I work across machine learning, full-stack web and cross-platform mobile apps, and co-founded Fly High Local, a software studio for local brands.
-      </p>
-      <div class="cta-group">
-        <a href="#projects" class="btn btn-primary">Explore My Work</a>
-        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+    <section id="work">
+      <div class="section-head">
+        <div><div class="kicker">Selected work</div><h2 class="section-title">A few projects worth exploring.</h2></div>
+        <p class="section-note">A curated starting point. The complete catalogue below includes public and private repositories, with access status labelled clearly.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature"><div><div class="label">Machine learning · Forecasting</div><h3>Nimbora</h3><p>Air-quality forecasting and evaluation across Indian monitoring stations, with feature engineering, model comparisons and a Streamlit interface.</p></div><a href="https://github.com/harshit2k9/Nimbora" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+        <article class="feature"><div><div class="label">ML systems · NumPy</div><h3>LightEngine AI</h3><p>A framework-light image-classification pipeline built with NumPy. Benchmarks are explicitly scoped to its synthetic geometric-shape dataset.</p></div><a href="https://github.com/harshit2k9/LightEngine-AI" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+        <article class="feature"><div><div class="label">Full-stack · Document workflows</div><h3>Doc-Vault</h3><p>A legal-document management prototype exploring case workflows, evidence handling and role-aware access controls.</p></div><a href="https://github.com/harshit2k9/Doc-Vault" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+        <article class="feature"><div><div class="label">Fintech · Data processing</div><h3>FundMF</h3><p>A mutual-fund portfolio tracking application with statement ingestion, holdings and NAV-oriented portfolio views.</p></div><a href="https://github.com/harshit2k9/fundmf" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+        <article class="feature"><div><div class="label">Mobile · Productivity</div><h3>Padhora</h3><p>A Flutter study-planning application with reminders, notes, points and a Supabase-backed data layer.</p></div><a href="https://github.com/harshit2k9/Padhora" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+        <article class="feature"><div><div class="label">Data products · Sustainability</div><h3>Campus-Eco</h3><p>A campus energy and carbon-audit prototype. Public demo readings are labelled separately from simulated or measured telemetry.</p></div><a href="https://github.com/harshit2k9/Campus-Eco" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
       </div>
     </section>
 
     <section id="about">
-      <div class="section-header">
-        <h2>About Me</h2>
-        <p>Background, focus areas and core technologies.</p>
-      </div>
+      <div class="section-head"><div><div class="kicker">About</div><h2 class="section-title">Curiosity backed by implementation.</h2></div></div>
       <div class="about-grid">
-        <div class="about-text">
-          <p>
-            I am a developer who turns ideas into working digital products. From a low-memory image classifier built from scratch in NumPy to real-time chat apps and study planners, I care about clean architecture and interfaces that feel effortless.
-          </p>
-          <p>
-            I work across frontend, backend and mobile, and I lead software development at Fly High Local, where we ship websites and apps for local businesses.
-          </p>
-        </div>
-        <div class="skills-box">
-          <h3>Core Stack &amp; Tools</h3>
-          <div class="skill-tags">
-            <span class="tag">Python</span>
-            <span class="tag">JavaScript / TypeScript</span>
-            <span class="tag">Dart / Flutter</span>
-            <span class="tag">HTML5 &amp; CSS3</span>
-            <span class="tag">React &amp; Next.js</span>
-            <span class="tag">Node.js / Express</span>
-            <span class="tag">FastAPI / Flask</span>
-            <span class="tag">Firebase &amp; Supabase</span>
-            <span class="tag">NumPy / ML from scratch</span>
-            <span class="tag">Git &amp; GitHub</span>
-            <span class="tag">Docker</span>
-            <span class="tag">SQL / PostgreSQL</span>
-          </div>
-        </div>
+        <article class="about-card"><h3>What I work on</h3><p>I enjoy taking projects from an initial idea through implementation: designing interfaces, connecting services, shaping data flows, testing assumptions and documenting trade-offs. My current interests span software engineering, ML engineering, full-stack development and quantitative research.</p></article>
+        <article class="about-card"><h3>Education &amp; community</h3><p>B.Tech in Mathematics &amp; Computing at Delhi Technological University. I also co-founded Fly High Local, a software initiative focused on digital products for local businesses.</p><div class="chips"><span class="chip">DTU</span><span class="chip">Product building</span><span class="chip">Open-source learning</span></div></article>
       </div>
-      <div style="margin-top:1.5rem;">
-        <div class="info-box">
-          <h3>Quick Facts</h3>
-          <ul class="info-list">
-            <li><strong>Education:</strong> B.Tech, Delhi Technological University (DTU) — 1st year</li>
-            <li><strong>Focus:</strong> Machine Learning, Full-Stack Development</li>
-            <li><strong>Location:</strong> Delhi / Gurugram, India</li>
-            <li><strong>GitHub:</strong> <a href="https://github.com/harshit2k9" target="_blank" rel="noopener">github.com/harshit2k9</a></li>
-            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/harshit-hustle-code/" target="_blank" rel="noopener">linkedin.com/in/harshit-hustle-code</a></li>
-            <li><strong>Public repos:</strong> 17 on GitHub</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section id="achievements">
-      <div class="section-header">
-        <h2>Achievements</h2>
-        <p>Milestones, roles and recognitions.</p>
-      </div>
-      <div class="achievements">
-        <div class="ach-card">
-          <div class="ach-meta">Co-Founder &amp; Head of Software Development</div>
-          <h3>Fly High Local</h3>
-          <p>Co-founded a software studio that builds websites, mobile apps and online order systems for local brands. I lead all software development.</p>
-        </div>
-        <div class="ach-card">
-          <div class="ach-meta">Smart India Hackathon 2026</div>
-          <h3>Doc-Vault (SIH26190)</h3>
-          <p>Built a secure digital document management system for legal and investigation documents (Blockchain &amp; Cybersecurity track).</p>
-        </div>
-        <div class="ach-card">
-          <div class="ach-meta">B.Tech Project, DTU</div>
-          <h3>Light Engine AI</h3>
-          <p>Framework-free ML pipeline in pure NumPy with ~91-95% memory reduction, supervised by Prof. Sangita Kansal and Ms. Anju Kansal.</p>
-        </div>
-        <div class="ach-card">
-          <div class="ach-meta">Open Source</div>
-          <h3>17 Public Repositories</h3>
-          <p>Published projects spanning ML, web apps, mobile apps, games and developer tools on GitHub.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="courses">
-      <div class="section-header">
-        <h2>Courses &amp; Certifications</h2>
-        <p>Formal coursework and verified certificates.</p>
-      </div>
-      <div class="courses">
-        <div class="course-card">
-          <div class="course-org">Harvard University (edX) · CS50x</div>
-          <h3>Introduction to Computer Science</h3>
-          <p>Foundations of computer science: algorithms, data structures, memory, web and more.</p>
-        </div>
-        <div class="course-card">
-          <div class="course-org">Harvard University (edX) · CS50P</div>
-          <h3>Introduction to Python Programming</h3>
-          <p>Python fundamentals, functions, exceptions, file I/O, regular expressions and OOP.</p>
-        </div>
-        <div class="course-card">
-          <div class="course-org">Delhi Technological University</div>
-          <h3>B.Tech Undergraduate Studies</h3>
-          <p>First-year engineering coursework with focus on ML and full-stack development.</p>
-        </div>
-      </div>
+      <div class="about-card" style="margin-top:16px"><h3>Technologies I’ve worked with</h3><div class="chips"><span class="chip">Python</span><span class="chip">C++</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">React</span><span class="chip">Node.js</span><span class="chip">Flutter / Dart</span><span class="chip">NumPy</span><span class="chip">Flask</span><span class="chip">FastAPI</span><span class="chip">Firebase</span><span class="chip">Supabase</span><span class="chip">PostgreSQL</span><span class="chip">GitHub Actions</span><span class="chip">Docker</span></div></div>
     </section>
 
     <section id="projects">
-      <div class="section-header">
-        <h2>Apps &amp; Websites</h2>
-        <p>All my websites and applications with live links. Mobile apps ship as APKs on request.</p>
+      <div class="section-head"><div><div class="kicker">Project archive</div><h2 class="section-title">The full catalogue.</h2></div><p class="section-note">Public projects link directly to source. Private projects are listed for portfolio completeness but their source links are intentionally not exposed.</p></div>
+      <div class="toolbar">
+        <input class="search" id="project-search" type="search" placeholder="Search projects or technologies…" aria-label="Search projects">
+        <div class="filters" id="filters" aria-label="Filter projects"></div>
       </div>
+      <div class="project-grid" id="project-grid" aria-live="polite"></div>
+    </section>
 
-      <h3 style="margin:0 0 1rem; font-size:1.15rem;">Websites &amp; Web Apps</h3>
-      <div class="projects-grid" style="margin-bottom:2.5rem;">
-        <article class="project-card">
-          <div>
-            <div class="project-type">Website / Studio</div>
-            <h3>Fly High Local</h3>
-            <p>Professional websites, apps and online order systems for local brands. I co-founded it and lead software development.</p>
-            <div class="project-tech"><span>Web</span><span>Apps</span><span>Local Brands</span></div>
-          </div>
-          <div class="project-links">
-            <a href="https://flyhighlocal.qd.je/" target="_blank" rel="noopener">Live Website &rarr;</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div>
-            <div class="project-type">Web Application</div>
-            <h3>Shoot The Enemy</h3>
-            <p>Browser-based arcade shooter built from scratch in vanilla JS and HTML5 Canvas with pixel-perfect collision detection.</p>
-            <div class="project-tech"><span>JavaScript</span><span>HTML5 Canvas</span></div>
-          </div>
-          <div class="project-links">
-            <a href="https://harshit2k9.github.io/Shoot-The-Enemy-2D-Game-Collision-Engine/" target="_blank" rel="noopener">Live Demo &rarr;</a>
-            <a href="https://github.com/harshit2k9/Shoot-The-Enemy-2D-Game-Collision-Engine" target="_blank" rel="noopener">Source Code</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div>
-            <div class="project-type">Web Application</div>
-            <h3>Monty Hall Paradox Simulator</h3>
-            <p>Interactive simulator exploring the Monty Hall problem.</p>
-            <div class="project-tech"><span>JavaScript</span><span>HTML5</span></div>
-          </div>
-          <div class="project-links">
-            <a href="https://harshit2k9.github.io/Monty-Hall-Paradox-Simulator/" target="_blank" rel="noopener">Live Demo &rarr;</a>
-            <a href="https://github.com/harshit2k9/Monty-Hall-Paradox-Simulator" target="_blank" rel="noopener">Source Code</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div>
-            <div class="project-type">Web Application</div>
-            <h3>Newszzz</h3>
-            <p>News aggregator and reader application.</p>
-            <div class="project-tech"><span>HTML</span><span>JavaScript</span></div>
-          </div>
-          <div class="project-links">
-            <a href="https://replit.com/@harshit2k9/Newszzz" target="_blank" rel="noopener">Live on Replit &rarr;</a>
-            <a href="https://github.com/harshit2k9/Newszzz" target="_blank" rel="noopener">Source Code</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div>
-            <div class="project-type">Web Dashboard</div>
-            <h3>Light Engine AI</h3>
-            <p>Low-memory image classification system with an interactive web dashboard showing predictions, probabilities and model metrics.</p>
-            <div class="project-tech"><span>Python</span><span>NumPy</span><span>Flask</span></div>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/harshit2k9/LightEngine-AI" target="_blank" rel="noopener">Source Code</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div>
-            <div class="project-type">Web Platform</div>
-            <h3>Campus-Eco</h3>
-            <p>Pure-software campus carbon and energy audit platform with real-time telemetry, anomaly detection and gamified conservation.</p>
-            <div class="project-tech"><span>React</span><span>TypeScript</span><span>Vite</span></div>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/harshit2k9/Campus-Eco" target="_blank" rel="noopener">Source Code</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div>
-            <div class="project-type">Web Platform</div>
-            <h3>Doc-Vault</h3>
-            <p>Secure digital document management system for legal and investigation documents (SIH 2026, Blockchain &amp; Cybersecurity).</p>
-            <div class="project-tech"><span>FastAPI</span><span>React</span><span>PostgreSQL</span></div>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/harshit2k9/Doc-Vault" target="_blank" rel="noopener">Source Code</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div>
-            <div class="project-type">Web Application</div>
-            <h3>Unsearch</h3>
-            <p>Image search engine built with HTML and JavaScript.</p>
-            <div class="project-tech"><span>HTML</span><span>JavaScript</span></div>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/harshit2k9/Unsearch" target="_blank" rel="noopener">Source Code</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div>
-            <div class="project-type">Web Application</div>
-            <h3>MaskChecker</h3>
-            <p>AI model that detects whether a person is wearing a mask.</p>
-            <div class="project-tech"><span>HTML</span><span>AI / ML</span></div>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/harshit2k9/MaskChecker" target="_blank" rel="noopener">Source Code</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div>
-            <div class="project-type">Web Application</div>
-            <h3>Tic-Tac-Toe AI Engine</h3>
-            <p>Unbeatable Tic-Tac-Toe AI built with the Minimax algorithm.</p>
-            <div class="project-tech"><span>JavaScript</span></div>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/harshit2k9/Tic-Tac-Toe-AI-Engine" target="_blank" rel="noopener">Source Code</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div>
-            <div class="project-type">Web Application</div>
-            <h3>Typing Speed Test</h3>
-            <p>Typing speed calculator web app.</p>
-            <div class="project-tech"><span>JavaScript</span></div>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/harshit2k9/TypingSpeedTest" target="_blank" rel="noopener">Source Code</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div>
-            <div class="project-type">Web Application</div>
-            <h3>Real-Time Weather App</h3>
-            <p>Real-time weather application built in Python.</p>
-            <div class="project-tech"><span>Python</span></div>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/harshit2k9/Real-Time-Weather-App" target="_blank" rel="noopener">Source Code</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div>
-            <div class="project-type">Web Application</div>
-            <h3>Chatoid</h3>
-            <p>Real-time text chat application using Firebase as the database.</p>
-            <div class="project-tech"><span>HTML</span><span>Firebase</span></div>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/harshit2k9/Chatoid-Real-Time-Communication-Hub" target="_blank" rel="noopener">Source Code</a>
-          </div>
-        </article>
-      </div>
-
-      <h3 style="margin:0 0 1rem; font-size:1.15rem;">Mobile Apps (Android)</h3>
-      <div class="projects-grid">
-        <article class="project-card">
-          <div>
-            <div class="project-type">Mobile App · Flutter</div>
-            <h3>Padhora</h3>
-            <p>Native Android study planner with automated alarms, points, leaderboards, chat, notes and offline sync on a Supabase backend.</p>
-            <div class="project-tech"><span>Flutter</span><span>Dart</span><span>Supabase</span></div>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/harshit2k9/Padhora" target="_blank" rel="noopener">Source Code</a>
-            <a href="https://github.com/harshit2k9/Padhora/releases" target="_blank" rel="noopener">Download APK</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div>
-            <div class="project-type">Mobile App · Flutter</div>
-            <h3>Shinakht</h3>
-            <p>Elderly safety app with patient and caregiver modes on Firebase: SOS, live location, geofencing and reminders.</p>
-            <div class="project-tech"><span>Flutter</span><span>Firebase</span><span>Python</span></div>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/harshit2k9/Shinakht_An_Identity" target="_blank" rel="noopener">Source Code</a>
-            <a href="https://github.com/harshit2k9/Shinakht_An_Identity/releases" target="_blank" rel="noopener">Download APK</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div>
-            <div class="project-type">Mobile App + Web · Flutter</div>
-            <h3>Fund MF</h3>
-            <p>Portfolio tracker for mutual fund investors: CAMS statement parsing, live NAVs, holdings and transactions, with an admin panel.</p>
-            <div class="project-tech"><span>Flutter</span><span>Firebase</span><span>Node.js</span></div>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/harshit2k9/fundmf" target="_blank" rel="noopener">Source Code</a>
-            <a href="https://github.com/harshit2k9/fundmf/releases" target="_blank" rel="noopener">Download APK</a>
-            <a href="https://github.com/harshit2k9/fundmf-website" target="_blank" rel="noopener">Web Companion</a>
-          </div>
-        </article>
+    <section id="collaborations">
+      <div class="section-head"><div><div class="kicker">Collaborations</div><h2 class="section-title">Work beyond my own repositories.</h2></div></div>
+      <div class="collab-grid">
+        <article class="collab"><h3>Fly High Local</h3><p>Software studio focused on websites, mobile applications and online ordering experiences for local businesses. Co-founded; software development leadership.</p><a href="https://flyhighlocal.qd.je/" target="_blank" rel="noopener noreferrer">Website ↗</a> · <a href="https://github.com/flyhighlocal/flyhighlocal" target="_blank" rel="noopener noreferrer">Collaborator repository ↗</a></article>
+        <article class="collab"><h3>DementiaModel VX 26</h3><p>External collaboration repository. The source is maintained by its owner; this portfolio does not imply repository ownership.</p><a href="https://github.com/anish-kumar007/DementiaModel_VX_26" target="_blank" rel="noopener noreferrer">Collaborator repository ↗</a></article>
       </div>
     </section>
 
     <section id="contact">
-      <div class="section-header">
-        <h2>Contact</h2>
-        <p>Interested in collaborating, hiring, or discussing a project? Reach out directly.</p>
-      </div>
-
-      <div class="contact-card">
-        <div class="contact-info">
-          <h3>Let's Connect</h3>
-          <p>Send a message using the form or reach out through email and social profiles below.</p>
-          <ul class="contact-details">
-            <li><strong>Email:</strong> <a href="mailto:harshit2k9@gmail.com">harshit2k9@gmail.com</a></li>
-            <li><strong>GitHub:</strong> <a href="https://github.com/harshit2k9" target="_blank" rel="noopener">github.com/harshit2k9</a></li>
-            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/harshit-hustle-code/" target="_blank" rel="noopener">linkedin.com/in/harshit-hustle-code</a></li>
-            <li><strong>Location:</strong> Delhi / Gurugram, India</li>
-          </ul>
-        </div>
-
-        <form class="contact-form" action="mailto:harshit2k9@gmail.com" method="post" enctype="text/plain">
-          <div class="form-group">
-            <input type="text" name="name" placeholder="Your Name" required />
-          </div>
-          <div class="form-group">
-            <input type="email" name="email" placeholder="Your Email" required />
-          </div>
-          <div class="form-group">
-            <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary">Send Message</button>
-        </form>
+      <div class="contact">
+        <div><div class="kicker">Contact</div><h2 class="section-title">Have a problem worth building for?</h2><p>For engineering opportunities, collaboration or project discussions, reach out.</p></div>
+        <div class="contact-links"><a class="btn primary" href="mailto:harshit2k9@gmail.com">Email me ↗</a><a class="btn" href="https://www.linkedin.com/in/harshit-hustle-code/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a class="btn" href="https://github.com/harshit2k9" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
       </div>
     </section>
   </main>
-
-  <footer>
-    <p>&copy; <span id="year">2026</span> Harshit Kumar. All rights reserved.</p>
-  </footer>
+  <footer><div class="wrap footer-row"><span>© <span id="year"></span> Harshit Kumar. Built with HTML, CSS and JavaScript.</span><span>Designed to document work accurately—not inflate it.</span></div></footer>
 
   <script>
+    const projects = [
+      {name:"AudioBook-Python",category:"Developer Tools",visibility:"Private",description:"Python CLI that extracts selectable PDF text and converts it to speech using gTTS, with configurable page ranges and output.",stack:"Python · pdfplumber · gTTS"},
+      {name:"Calculator Privacy Policy",repo:"calcprivacypolicy",category:"Web & UI",visibility:"Private",description:"Standalone privacy-policy page for a calculator application; policy claims require verification against the shipped app and its SDKs.",stack:"HTML · CSS"},
+      {name:"Campus-Eco",category:"AI & Data",visibility:"Public",description:"Campus energy and carbon-audit prototype with dashboards, ingestion APIs and virtual-meter support. Demo readings are not verified real-world savings.",stack:"React · TypeScript · Node.js",url:"https://github.com/harshit2k9/Campus-Eco"},
+      {name:"Chatoid",repo:"Chatoid-Real-Time-Communication-Hub",category:"Full-stack",visibility:"Public",description:"Browser-based real-time room-chat prototype using Firebase Cloud Firestore. Authentication and production-grade authorization remain future work.",stack:"HTML · Alpine.js · Firebase",url:"https://github.com/harshit2k9/Chatoid-Real-Time-Communication-Hub"},
+      {name:"Christmas Greeting",repo:"Christmas",category:"Web & UI",visibility:"Private",description:"Responsive festive landing page embedding an interactive Scratch project.",stack:"HTML · CSS · Scratch"},
+      {name:"CurrencyChange",repo:"currencychange",category:"Full-stack",visibility:"Private",description:"Currency conversion web application with a server-side provider proxy to keep API credentials out of browser code.",stack:"JavaScript · Node.js · Express"},
+      {name:"Doc-Vault",category:"Full-stack",visibility:"Public",description:"Legal and investigative document-management prototype exploring case workflows, evidence records and role-aware access. Not a certified case-management system.",stack:"FastAPI · React · Supabase",url:"https://github.com/harshit2k9/Doc-Vault"},
+      {name:"DSA Practice",repo:"DSA_Practice",category:"Developer Tools",visibility:"Private",description:"C++ data-structures and algorithms practice notes, exercises and contest problem sets.",stack:"C++ · STL · Codeforces"},
+      {name:"Find Movies",repo:"findmovies",category:"Full-stack",visibility:"Private",description:"Movie discovery and title-search interface backed by The Movie Database API through a Node.js proxy.",stack:"JavaScript · Node.js · TMDB"},
+      {name:"FundMF",repo:"fundmf",category:"Full-stack",visibility:"Public",description:"Mutual-fund portfolio tracker with statement ingestion, holdings, transaction history and NAV-oriented portfolio views. Not investment advice.",stack:"Flutter · Node.js · Firebase",url:"https://github.com/harshit2k9/fundmf"},
+      {name:"FundMF Web Client",repo:"fundmf-website",category:"Full-stack",visibility:"Public",description:"React and TypeScript web client for the FundMF portfolio application, integrating Firebase Authentication and backend services.",stack:"React · TypeScript · Vite",url:"https://github.com/harshit2k9/fundmf-website"},
+      {name:"Harshit Kumar — Astro Site",repo:"Harshit-Kumar",category:"Web & UI",visibility:"Private",description:"Astro 5 and Starlight documentation-site workspace; remaining starter content should be replaced before presenting it as a finished product.",stack:"Astro · Starlight"},
+      {name:"Harshit Kumar App Catalogue",repo:"harshitkumar",category:"Web & UI",visibility:"Private",description:"Static catalogue site for mobile applications, with app discovery and informational pages.",stack:"HTML · CSS · JavaScript"},
+      {name:"LightEngine AI",repo:"LightEngine-AI",category:"AI & Data",visibility:"Public",description:"Framework-light image-classification pipeline implemented with NumPy. Current accuracy results apply to a procedurally generated four-class shape task.",stack:"Python · NumPy · Flask",url:"https://github.com/harshit2k9/LightEngine-AI"},
+      {name:"Mask Checker",repo:"MaskChecker",category:"AI & Data",visibility:"Public",description:"Browser-based image-classification demo using TensorFlow.js and a hosted Teachable Machine model.",stack:"HTML · JavaScript · TensorFlow.js",url:"https://github.com/harshit2k9/MaskChecker"},
+      {name:"Monty Hall Simulator",repo:"Monty-Hall-Paradox-Simulator",category:"Experiments & Games",visibility:"Public",description:"Interactive probability simulator for exploring the Monty Hall problem and comparing stay-versus-switch outcomes.",stack:"JavaScript · p5.js",url:"https://github.com/harshit2k9/Monty-Hall-Paradox-Simulator"},
+      {name:"My App Store",repo:"myappstore",category:"Web & UI",visibility:"Private",description:"Static catalogue of Android applications and APK release artifacts; provenance and signing should be verified before distribution.",stack:"HTML · CSS"},
+      {name:"Newszzz",category:"Full-stack",visibility:"Public",description:"News search and reading application with a Node.js backend proxy for NewsAPI.",stack:"JavaScript · Node.js · Express",url:"https://github.com/harshit2k9/Newszzz"},
+      {name:"Nimbora",category:"AI & Data",visibility:"Public",description:"Air-quality forecasting and evaluation across Indian monitoring stations, with feature engineering, model comparisons and a Streamlit interface.",stack:"Python · scikit-learn · XGBoost · Streamlit",url:"https://github.com/harshit2k9/Nimbora"},
+      {name:"Notes of Tomorrow",repo:"NotesOfTomorrow",category:"Web & UI",visibility:"Private",description:"Static educational website with subject pages, learning resources and topic notes.",stack:"HTML · CSS · JavaScript"},
+      {name:"Padhora",category:"Mobile & Product",visibility:"Public",description:"Flutter study-planning application with reminders, notes, points and a Supabase-backed data layer.",stack:"Flutter · Dart · Supabase",url:"https://github.com/harshit2k9/Padhora"},
+      {name:"PassX",category:"Developer Tools",visibility:"Private",description:"Browser-only password-list learning prototype. It stores entries in plaintext localStorage and must not be used for real credentials.",stack:"HTML · CSS · JavaScript"},
+      {name:"QR Code Generator",repo:"QRCodeGeneratorPython",category:"Developer Tools",visibility:"Private",description:"Python command-line utility that generates SVG and PNG QR codes from text or URLs with configurable output and scale.",stack:"Python · PyQRCode"},
+      {name:"Real-Time Weather App",repo:"Real-Time-Weather-App",category:"Web & UI",visibility:"Public",description:"Python-based weather application for retrieving and presenting current weather information.",stack:"Python",url:"https://github.com/harshit2k9/Real-Time-Weather-App"},
+      {name:"Rock Paper Scissors",repo:"RockPaperScissors",category:"Experiments & Games",visibility:"Private",description:"Browser-based Rock Paper Scissors game with player/computer scores and result feedback.",stack:"HTML · CSS · JavaScript"},
+      {name:"Shinakht — Backend Workspace",repo:"Shinakht_An_Identity",category:"AI & Data",visibility:"Public",description:"Partial Firebase/backend workspace for a patient-and-caregiver companion concept. Not a complete runnable mobile application or medical device.",stack:"Python · Firebase · Firestore",url:"https://github.com/harshit2k9/Shinakht_An_Identity"},
+      {name:"Shinakht — Flutter Client",repo:"shinakht_test_app",category:"Mobile & Product",visibility:"Private",description:"Flutter Android client workspace with patient and caregiver experiences backed by Firebase. Uses synthetic data for development.",stack:"Flutter · Dart · Firebase"},
+      {name:"Shoot The Enemy",repo:"Shoot-The-Enemy-2D-Game-Collision-Engine",category:"Experiments & Games",visibility:"Public",description:"Browser-based canvas arcade game featuring sprite animation, colour-based pixel hit detection, scoring and restart flow.",stack:"JavaScript · HTML5 Canvas",url:"https://github.com/harshit2k9/Shoot-The-Enemy-2D-Game-Collision-Engine"},
+      {name:"ShopInOne",repo:"shopinone",category:"Web & UI",visibility:"Private",description:"Minimal static loading-screen and brand UI placeholder; not a functioning e-commerce application.",stack:"HTML · CSS"},
+      {name:"StudNote",category:"Web & UI",visibility:"Private",description:"Static educational landing-page prototype with subject cards and a Netlify contact form.",stack:"HTML · CSS · JavaScript"},
+      {name:"Tic-Tac-Toe AI Engine",repo:"Tic-Tac-Toe-AI-Engine",category:"Experiments & Games",visibility:"Public",description:"Browser-based Tic-Tac-Toe game with a deterministic minimax computer opponent.",stack:"JavaScript · p5.js · Minimax",url:"https://github.com/harshit2k9/Tic-Tac-Toe-AI-Engine"},
+      {name:"Tic-Tac-Toe",repo:"tictactoe",category:"Experiments & Games",visibility:"Private",description:"Two-player browser Tic-Tac-Toe game with winner and draw detection and terminal-state handling.",stack:"HTML · CSS · JavaScript"},
+      {name:"Typing Speed Test",repo:"TypingSpeedTest",category:"Web & UI",visibility:"Public",description:"Browser-based typing-speed test for measuring typing performance.",stack:"HTML · CSS · JavaScript",url:"https://github.com/harshit2k9/TypingSpeedTest"},
+      {name:"UnSearch",repo:"Unsearch",category:"Web & UI",visibility:"Public",description:"Single-page Unsplash image-search interface with pagination, loading/error states and responsive result cards.",stack:"HTML · Alpine.js · Unsplash API",url:"https://github.com/harshit2k9/Unsearch"},
+      {name:"Weatheroni",repo:"weatheroni",category:"Full-stack",visibility:"Private",description:"Weather dashboard using a Node.js proxy to call the Weather by API Ninjas provider.",stack:"JavaScript · Node.js · Express"},
+      {name:"Web Gazette",repo:"webgazette",category:"Full-stack",visibility:"Private",description:"Express-backed news reader that queries NewsAPI through a server-side key and validated API route.",stack:"JavaScript · Node.js · Express"}
+    ];
+    const categories = ["All","AI & Data","Full-stack","Mobile & Product","Web & UI","Developer Tools","Experiments & Games"];
+    const grid = document.getElementById("project-grid");
+    const filters = document.getElementById("filters");
+    const search = document.getElementById("project-search");
+    let activeCategory = "All";
+    categories.forEach((category) => {
+      const button = document.createElement("button");
+      button.className = "filter";
+      button.type = "button";
+      button.textContent = category;
+      button.setAttribute("aria-pressed", category === activeCategory ? "true" : "false");
+      button.addEventListener("click", () => {
+        activeCategory = category;
+        filters.querySelectorAll("button").forEach((item) => item.setAttribute("aria-pressed", item.textContent === activeCategory ? "true" : "false"));
+        renderProjects();
+      });
+      filters.appendChild(button);
+    });
+    function renderProjects() {
+      const term = search.value.trim().toLowerCase();
+      const visible = projects.filter((project) => {
+        const categoryMatch = activeCategory === "All" || project.category === activeCategory;
+        const text = [project.name,project.repo,project.description,project.stack,project.category].join(" ").toLowerCase();
+        return categoryMatch && text.includes(term);
+      });
+      grid.replaceChildren();
+      if (!visible.length) {
+        const empty = document.createElement("p"); empty.className = "empty"; empty.textContent = "No projects match this search."; grid.appendChild(empty); return;
+      }
+      visible.forEach((project) => {
+        const card = document.createElement("article"); card.className = "project";
+        const top = document.createElement("div"); top.className = "project-top";
+        const category = document.createElement("span"); category.className = "category"; category.textContent = project.category;
+        const visibility = document.createElement("span"); visibility.className = "visibility"; visibility.textContent = project.visibility + " source";
+        top.append(category,visibility);
+        const title = document.createElement("h3"); title.textContent = project.name;
+        const description = document.createElement("p"); description.textContent = project.description;
+        const bottom = document.createElement("div"); bottom.className = "project-bottom";
+        const stack = document.createElement("span"); stack.className = "stack"; stack.textContent = project.stack;
+        bottom.appendChild(stack);
+        if (project.url) {
+          const link = document.createElement("a"); link.className = "project-link"; link.href = project.url; link.target = "_blank"; link.rel = "noopener noreferrer"; link.textContent = "Source ↗"; bottom.appendChild(link);
+        } else {
+          const note = document.createElement("span"); note.className = "private-note"; note.textContent = "Private repository"; bottom.appendChild(note);
+        }
+        card.append(top,title,description,bottom); grid.appendChild(card);
+      });
+    }
+    search.addEventListener("input",renderProjects);
     document.getElementById("year").textContent = new Date().getFullYear();
+    renderProjects();
   </script>
 </body>
 </html>
