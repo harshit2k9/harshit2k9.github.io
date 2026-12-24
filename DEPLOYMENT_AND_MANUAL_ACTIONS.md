@@ -282,3 +282,68 @@ For every Pages-enabled repository:
 ## 10. Scope and exclusions
 
 The current connected owner inventory returned 38 repositories. The separate collaborator inventory and repositories contributed to are not treated as owned. DTU Riders remains excluded as requested. Campus-Eco was mentioned in earlier work but did not appear in the latest owner inventory; verify its current location before acting on it.
+
+
+## 11. Professional visibility recommendation (38 owned repositories)
+
+**Portfolio curation decision:** `DSA_Practice`, `fundmf-website`, and `fundmf` have been removed from the public portfolio catalogue. This does not delete any repository or change its GitHub visibility.
+
+### Keep private — current recommendation
+
+| Repository | Professional rationale |
+|---|---|
+| `fundmf` | Company-specific product and financial-data workflows. Keep private unless the company gives written authorization to publish the code and all related IP. |
+| `fundmf-website` | Company-specific client application. Keep private and do not showcase source or screenshots without written company approval. |
+| `DSA_Practice` | Personal practice repository; excluded from the curated portfolio. Private is reasonable. It may be public if it contains only original code and properly attributed material, but it is not a priority showcase. |
+| `PassX` | Password-manager prototype with plaintext browser storage. Keep private and do not represent it as safe for real credentials. |
+| `myappstore` | APK distribution repository. Keep private until ownership, signing provenance, licensing and distribution rights are confirmed. |
+| `shinakht_test_app` | Identity/pairing-related client app. Keep private until ownership permission, data handling and security are reviewed. |
+| `Shinakht_An_Identity` | Keep private unless independent ownership and publication permission are confirmed; identity-related data and security need careful review. |
+| `AudioBook-Python` | Keep private if any private PDFs or extracted text are committed. Public source is possible after sample/data review and a clear note about external text-to-speech processing. |
+| `calcprivacypolicy` | Keep private until ownership and policy accuracy against the shipped app are verified. |
+| `Christmas` | Private is reasonable for a small personal experiment; public is optional after asset/licence checks. |
+| `NotesOfTomorrow` | Keep private until content ownership, permissions and linked learning material are checked. |
+| `shopinone` | Unfinished commerce UI prototype; keep private or clearly label as a non-production prototype. |
+| `studyapp` | Empty repository; keep private or archive until populated. |
+| `Harshit-Kumar` | Keep private until starter content is replaced and the docs site is reviewed. |
+| `harshitkumar` | Keep private until the app catalogue and linked apps/assets are approved for publication. |
+| `StudNote` | Keep private until contact-form handling, personal information and content licensing are reviewed. |
+| `tictactoe` | Keep private until polished; can be public after basic test and documentation. |
+| `RockPaperScissors` | Same: public is fine after polishing and documentation. |
+| `findmovies` | Keep private until exposed API keys are rotated and source/history are reviewed. |
+| `currencychange` | Keep private until exposed provider keys are rotated and configuration/history are cleaned. |
+| `weatheroni` | Keep private until exposed provider keys are rotated and configuration/history are cleaned. |
+| `webgazette` | Keep private until API credentials, source terms and deployment configuration are reviewed. |
+| `Doc-Vault` | It is currently public, but should be switched to private if seeded credentials, sample personal data or weak database access rules remain. Reopen public visibility only after remediation. |
+| `Chatoid-Real-Time-Communication-Hub` | It is currently public, but should be switched to private if real chat data or unauthorized room/message access is possible. Reopen only after authorization rules are verified. |
+| `Padhora` | Public only if independently owned, no private user data/secrets are committed, and database policies are verified; otherwise private until approved. |
+
+### Public portfolio candidates
+
+Public is professionally appropriate for these independently owned projects after a final scan for secrets, private data and unlicensed assets:
+
+- `harshit2k9` — profile README.
+- `harshit2k9.github.io` — central portfolio.
+- `LightEngine-AI` — ML engineering and reproducibility.
+- `Nimbora` — ML forecasting/research; clearly state your individual contribution versus collaborators.
+- `Monty-Hall-Paradox-Simulator` — probability simulation.
+- `Tic-Tac-Toe-AI-Engine` — algorithmic game AI.
+- `TypingSpeedTest` — frontend interaction and measurement.
+- `MaskChecker` — browser ML demo; disclose image/camera processing and verify model/assets licensing.
+- `Unsearch` — frontend/API integration; keep API credentials out of client code.
+- `Real-Time-Weather-App` — public if credentials are not embedded and runtime requirements are documented.
+- `QRCodeGeneratorPython` — public after dependency and input/output review.
+- `Newszzz` — public only after exposed API keys are rotated and secrets are removed from current files and history.
+- `Shoot-The-Enemy-2D-Game-Collision-Engine` — public if all code/assets are yours or appropriately licensed.
+
+### Collaborator repositories
+
+- `flyhighlocal/flyhighlocal` and `anish-kumar007/DementiaModel_VX_26`: do not change visibility; the repository owners decide. Describe only your contribution in your portfolio.
+
+### Before changing visibility
+
+Review the entire Git history, not just current files. Rotate exposed credentials; deleting a secret from the latest commit does not invalidate it or erase earlier history. Check company contracts/IP, datasets, sample records, API terms, licences and third-party assets. GitHub confirms that public repositories are accessible to everyone, and visibility changes can affect forks, Pages, Actions logs, stars and watchers.
+
+- [About repository visibility](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories)
+- [Setting repository visibility](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility)
+- [Repository security best practices](https://docs.github.com/en/repositories/creating-and-managing-repositories/best-practices-for-repositories)
