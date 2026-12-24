@@ -21,6 +21,15 @@ The portfolio catalogue now shows a **Live demo** link only for workflows that c
 
 The portfolio itself was updated in commits `4d29ff1`, `5733106`, `2542857`, `006cf9a` and `50ad8af`. Its Pages workflow was already present and had previously deployed successfully. The latest content commits did not return a new workflow run through the connected GitHub integration, so manually dispatch the portfolio workflow after these commits: open the portfolio repository → **Actions** → **Deploy portfolio to GitHub Pages** → **Run workflow** → select `main` → **Run workflow**. Wait for green status, then visit `https://harshit2k9.github.io/` and confirm the latest catalogue changes appear.
 
+### GitHub profile README — `harshit2k9`
+
+1. Open [the profile repository](https://github.com/harshit2k9/harshit2k9).
+2. Edit only `README.md`; GitHub renders it on your profile.
+3. Keep the headline, selected projects, technical toolkit and current learning section aligned with work you can demonstrate.
+4. Check every project link and remove outdated or unsupported claims.
+5. Do not add private repository details, credentials, personal data or unverified achievements.
+6. Commit the README update to `main`; no Pages deployment is needed for a profile README.
+
 ## 2. Finish the two blocked Pages projects
 
 Do this separately for **MaskChecker** and **UnSearch**:
