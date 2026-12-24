@@ -3,220 +3,125 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090d18">
-  <meta name="description" content="Harshit Kumar — software developer building across machine learning, full-stack engineering, mobile apps and data-driven products.">
-  <meta property="og:title" content="Harshit Kumar | Software Developer">
-  <meta property="og:description" content="Selected work across machine learning, full-stack engineering, mobile apps and developer tools.">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Harshit Kumar — Mathematics and Computing undergraduate building software across machine learning, full-stack engineering and data-driven applications.">
+  <meta property="og:title" content="Harshit Kumar | Software & ML Engineering">
+  <meta property="og:description" content="Selected engineering projects, technical interests and ways to connect.">
   <meta property="og:type" content="website">
-  <title>Harshit Kumar — Software Developer</title>
+  <title>Harshit Kumar | Software & ML Engineering</title>
   <style>
-    :root{color-scheme:dark;--bg:#090d18;--panel:#111827;--panel2:#151f31;--text:#eef3ff;--muted:#9aa9c2;--line:#26344b;--accent:#8be9fd;--accent2:#b8a1ff;--green:#a8f0c6;--max:1160px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 12% 0%,rgba(87,108,255,.14),transparent 34rem),radial-gradient(ellipse at 90% 15%,rgba(57,208,190,.09),transparent 32rem),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    :root{color-scheme:dark;--bg:#0b1020;--surface:#111a2d;--surface2:#15213a;--text:#eef3ff;--muted:#a5b2c9;--line:#293751;--accent:#8be9fd;--violet:#b9a5ff;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 12% 0%,rgba(84,111,255,.15),transparent 34rem),radial-gradient(ellipse at 95% 15%,rgba(54,201,184,.08),transparent 30rem),var(--bg);color:var(--text);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
     a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}.wrap{width:min(calc(100% - 40px),var(--max));margin:auto}
-    .topbar{position:sticky;top:0;z-index:10;background:rgba(9,13,24,.82);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.07)}
-    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:-.04em;font-size:1.1rem}.brand span{color:var(--accent)}
-    .navlinks{display:flex;gap:24px;align-items:center;color:var(--muted);font-size:.9rem}.navlinks a:hover{color:var(--text)}
-    .hero{padding:100px 0 82px;display:grid;grid-template-columns:1.35fr .65fr;gap:56px;align-items:center}.eyebrow{color:var(--accent);font-size:.78rem;text-transform:uppercase;letter-spacing:.18em;font-weight:800}
-    h1{font-size:clamp(2.8rem,7vw,5.6rem);line-height:1.02;letter-spacing:-.065em;margin:18px 0 22px;max-width:850px}h1 em{font-style:normal;color:var(--accent)}
-    .lede{color:var(--muted);font-size:1.12rem;max-width:690px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:999px;padding:11px 18px;font-weight:700;font-size:.9rem;transition:.2s}.btn.primary{background:var(--accent);color:#07121b;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}
-    .hero-card{border:1px solid var(--line);border-radius:24px;background:linear-gradient(150deg,rgba(21,31,49,.95),rgba(11,17,29,.95));padding:26px;box-shadow:0 24px 80px rgba(0,0,0,.22)}
-    .hero-card .monogram{font-size:3.4rem;line-height:1;font-weight:900;letter-spacing:-.08em;color:var(--accent)}.hero-card h2{font-size:1.05rem;margin:18px 0 4px}.hero-card p{margin:0;color:var(--muted);font-size:.9rem}
-    .quickfacts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}.quickfacts div{padding-top:12px;border-top:1px solid var(--line)}.quickfacts strong{display:block;font-size:1.25rem}.quickfacts span{font-size:.76rem;color:var(--muted)}
-    section{padding:54px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:24px}.kicker{color:var(--accent2);font-size:.76rem;text-transform:uppercase;letter-spacing:.16em;font-weight:800}
-    h2.section-title{font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.05em;line-height:1.1;margin:8px 0 0}.section-note{color:var(--muted);max-width:500px;font-size:.92rem}
-    .feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{min-height:220px;padding:23px;border-radius:20px;background:linear-gradient(150deg,var(--panel2),var(--panel));border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between}
-    .feature .label{color:var(--accent);font-size:.72rem;text-transform:uppercase;letter-spacing:.13em;font-weight:800}.feature h3{font-size:1.28rem;letter-spacing:-.035em;margin:12px 0 8px}.feature p{margin:0;color:var(--muted);font-size:.9rem}.feature a{margin-top:20px;font-weight:700;font-size:.86rem;color:var(--accent)}
-    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.about-card{border:1px solid var(--line);border-radius:20px;background:rgba(17,24,39,.75);padding:26px}.about-card p{margin:0;color:var(--muted)}.about-card h3{margin:0 0 12px;font-size:1.08rem}
-    .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}.chip{padding:6px 11px;border:1px solid var(--line);border-radius:999px;color:#c9d5e9;font-size:.8rem;background:rgba(255,255,255,.025)}
-    .toolbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:24px 0 18px}.search{flex:1;min-width:220px;background:#0e1625;border:1px solid var(--line);border-radius:12px;color:var(--text);padding:12px 14px;font:inherit;outline:none}.search:focus{border-color:var(--accent)}
-    .filters{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid var(--line);border-radius:999px;padding:8px 12px;background:transparent;color:var(--muted);font:inherit;font-size:.82rem;cursor:pointer}.filter[aria-pressed="true"]{background:rgba(139,233,253,.13);border-color:var(--accent);color:var(--accent)}
-    .project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.project{padding:20px;border:1px solid var(--line);border-radius:17px;background:rgba(17,24,39,.78);display:flex;flex-direction:column;min-height:228px;transition:.2s}.project:hover{transform:translateY(-3px);border-color:#48617f}
-    .project-top{display:flex;justify-content:space-between;gap:12px;align-items:center}.category{color:var(--accent2);font-size:.7rem;text-transform:uppercase;letter-spacing:.12em;font-weight:800}.visibility{font-size:.68rem;border:1px solid var(--line);color:var(--muted);padding:3px 8px;border-radius:999px;white-space:nowrap}
-    .project h3{font-size:1.05rem;line-height:1.3;margin:15px 0 8px;letter-spacing:-.02em}.project p{font-size:.85rem;color:var(--muted);margin:0 0 18px}.project-bottom{margin-top:auto;display:flex;justify-content:space-between;gap:12px;align-items:center}.stack{font-size:.72rem;color:#8e9db5}.project-link{font-size:.8rem;color:var(--accent);font-weight:800}.private-note{font-size:.76rem;color:#8e9db5}
-    .collab-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.collab{border:1px solid var(--line);border-radius:17px;background:rgba(17,24,39,.72);padding:22px}.collab h3{margin:0 0 8px}.collab p{color:var(--muted);margin:0 0 12px;font-size:.9rem}.collab a{color:var(--accent);font-weight:700;font-size:.86rem}
-    .contact{border:1px solid var(--line);border-radius:24px;background:linear-gradient(135deg,rgba(139,233,253,.1),rgba(184,161,255,.08));padding:32px;display:flex;align-items:center;justify-content:space-between;gap:30px}.contact p{color:var(--muted);margin:8px 0 0}.contact-links{display:flex;gap:10px;flex-wrap:wrap}
-    footer{padding:34px 0 50px;color:#77869e;font-size:.8rem;border-top:1px solid rgba(255,255,255,.07);margin-top:54px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-    .empty{grid-column:1/-1;color:var(--muted);padding:30px;text-align:center;border:1px dashed var(--line);border-radius:14px}
-    @media(max-width:900px){.hero{grid-template-columns:1fr;gap:28px;padding-top:75px}.hero-card{max-width:520px}.feature-grid,.project-grid{grid-template-columns:repeat(2,1fr)}}
-    @media(max-width:640px){.wrap{width:min(calc(100% - 28px),var(--max))}.nav{height:auto;min-height:64px;align-items:flex-start;padding:16px 0}.navlinks{gap:12px;flex-wrap:wrap;justify-content:flex-end;font-size:.78rem}.hero{padding:64px 0 42px}section{padding:38px 0}.section-head{display:block}.feature-grid,.project-grid,.about-grid,.collab-grid{grid-template-columns:1fr}.contact{display:block;padding:24px}.contact-links{margin-top:20px}.quickfacts{grid-template-columns:1fr 1fr}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+    .topbar{position:sticky;top:0;z-index:5;background:rgba(11,16,32,.86);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.07)}.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:850;letter-spacing:-.05em;font-size:1.1rem}.brand span{color:var(--accent)}.navlinks{display:flex;gap:24px;color:var(--muted);font-size:.9rem}
+    .hero{padding:100px 0 82px;display:grid;grid-template-columns:1.35fr .65fr;gap:52px;align-items:center}.eyebrow,.kicker{font-size:.75rem;text-transform:uppercase;letter-spacing:.16em;font-weight:800;color:var(--accent)}h1{font-size:clamp(2.8rem,7vw,5.3rem);line-height:1.02;letter-spacing:-.065em;margin:18px 0 22px;max-width:800px}h1 em{font-style:normal;color:var(--accent)}.lede{color:var(--muted);font-size:1.12rem;max-width:680px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:999px;padding:10px 17px;font-weight:700;font-size:.9rem}.btn.primary{background:var(--accent);color:#07121b;border-color:var(--accent)}.profile-card{padding:26px;border:1px solid var(--line);border-radius:23px;background:linear-gradient(150deg,rgba(21,33,58,.96),rgba(13,20,36,.96));box-shadow:0 24px 80px rgba(0,0,0,.2)}.monogram{font-size:3.2rem;line-height:1;font-weight:900;letter-spacing:-.08em;color:var(--accent)}.profile-card h2{font-size:1.05rem;margin:18px 0 5px}.profile-card p{margin:0;color:var(--muted);font-size:.92rem}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.tag{font-size:.76rem;color:#d4def0;border:1px solid var(--line);border-radius:999px;padding:5px 10px}
+    section{padding:54px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:24px}h2.section-title{font-size:clamp(1.8rem,4vw,2.55rem);letter-spacing:-.05em;line-height:1.1;margin:8px 0 0}.section-note{color:var(--muted);max-width:520px;font-size:.9rem}
+    .feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.feature,.project,.info-card{border:1px solid var(--line);border-radius:19px;background:linear-gradient(150deg,var(--surface2),var(--surface));padding:23px}.feature{min-height:220px;display:flex;flex-direction:column;justify-content:space-between}.label{font-size:.7rem;text-transform:uppercase;letter-spacing:.13em;color:var(--accent);font-weight:800}.feature h3,.project h3{font-size:1.18rem;letter-spacing:-.03em;margin:11px 0 8px}.feature p,.project p,.info-card p{margin:0;color:var(--muted);font-size:.9rem}.card-link{display:inline-block;margin-top:18px;color:var(--accent);font-weight:800;font-size:.85rem}
+    .focus-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.info-card h3{margin:0 0 8px;font-size:1rem}.info-card{padding:20px}
+    .toolbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:24px 0 18px}.search{flex:1;min-width:220px;background:#0e1628;border:1px solid var(--line);border-radius:12px;color:var(--text);padding:12px 14px;font:inherit}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid var(--line);border-radius:999px;padding:7px 12px;background:transparent;color:var(--muted);font:inherit;font-size:.8rem;cursor:pointer}.filter[aria-pressed="true"]{background:rgba(139,233,253,.12);border-color:var(--accent);color:var(--accent)}
+    .project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.project{padding:19px;min-height:215px;display:flex;flex-direction:column}.project-top{display:flex;justify-content:space-between;gap:10px;align-items:center}.category{font-size:.68rem;text-transform:uppercase;letter-spacing:.11em;color:var(--violet);font-weight:800}.project p{font-size:.84rem}.project-bottom{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:auto;padding-top:18px}.stack{font-size:.7rem;color:#91a0b9}.project-link{font-size:.8rem;color:var(--accent);font-weight:800}.empty{grid-column:1/-1;color:var(--muted);padding:28px;text-align:center;border:1px dashed var(--line);border-radius:14px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.about-card{border:1px solid var(--line);border-radius:19px;background:rgba(17,26,45,.75);padding:24px}.about-card h3{margin:0 0 9px}.about-card p{margin:0;color:var(--muted);font-size:.92rem}
+    .contact{border:1px solid var(--line);border-radius:23px;background:linear-gradient(130deg,rgba(139,233,253,.09),rgba(185,165,255,.08));padding:30px;display:flex;align-items:center;justify-content:space-between;gap:25px}.contact p{color:var(--muted);margin:8px 0 0}.contact-links{display:flex;gap:10px;flex-wrap:wrap}
+    footer{padding:30px 0 45px;color:#8492aa;font-size:.8rem;border-top:1px solid rgba(255,255,255,.07);margin-top:48px}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:900px){.hero{grid-template-columns:1fr;gap:25px;padding-top:75px}.profile-card{max-width:560px}.focus-grid{grid-template-columns:repeat(2,1fr)}.project-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:640px){.wrap{width:min(calc(100% - 28px),var(--max))}.nav{padding:14px 0;align-items:flex-start}.navlinks{gap:12px;flex-wrap:wrap;justify-content:flex-end;font-size:.78rem}.hero{padding:60px 0 42px}section{padding:38px 0}.section-head{display:block}.feature-grid,.project-grid,.about-grid{grid-template-columns:1fr}.focus-grid{grid-template-columns:1fr 1fr}.contact{display:block;padding:23px}.contact-links{margin-top:18px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
 </head>
 <body>
-  <header class="topbar">
-    <div class="wrap nav">
-      <a class="brand" href="#home">Harshit<span>.</span></a>
-      <nav class="navlinks" aria-label="Main navigation">
-        <a href="#work">Work</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#collaborations">Collaborations</a><a href="#contact">Contact</a>
-      </nav>
+<header class="topbar"><div class="wrap nav"><a class="brand" href="#home">Harshit<span>.</span></a><nav class="navlinks" aria-label="Main navigation"><a href="#work">Work</a><a href="#focus">Focus</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
+<main id="home" class="wrap">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Mathematics · Software · Machine Learning</div>
+      <h1>Building software with <em>mathematical thinking.</em></h1>
+      <p class="lede">I’m Harshit Kumar, a Mathematics &amp; Computing undergraduate at Delhi Technological University. I enjoy turning ideas into working systems—building applications, experimenting with machine learning and studying the algorithms and mathematics behind them.</p>
+      <div class="actions"><a class="btn primary" href="#work">Explore selected work ↓</a><a class="btn" href="https://www.linkedin.com/in/harshit-hustle-code/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a class="btn" href="https://github.com/harshit2k9" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
     </div>
-  </header>
-  <main id="home" class="wrap">
-    <section class="hero">
-      <div>
-        <div class="eyebrow">Software Developer · Builder · Research-minded</div>
-        <h1>I turn ideas into <em>useful software.</em></h1>
-        <p class="lede">I’m Harshit Kumar, a Mathematics &amp; Computing undergraduate at Delhi Technological University. I build across full-stack engineering, machine learning, mobile applications and data-driven products—with a focus on practical systems, clear documentation and honest evaluation.</p>
-        <div class="actions">
-          <a class="btn primary" href="#projects">Explore projects ↓</a>
-          <a class="btn" href="https://www.linkedin.com/in/harshit-hustle-code/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-          <a class="btn" href="https://github.com/harshit2k9" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        </div>
-      </div>
-      <aside class="hero-card" aria-label="Profile summary">
-        <div class="monogram">HK.</div>
-        <h2>Engineering across the stack</h2>
-        <p>From data pipelines and APIs to interfaces, mobile apps and experiments.</p>
-        <div class="quickfacts">
-          <div><strong>32</strong><span>Curated project repositories represented</span></div>
-          <div><strong>4</strong><span>Core areas of exploration</span></div>
-          <div><strong>DTU</strong><span>Mathematics &amp; Computing</span></div>
-          <div><strong>India</strong><span>Based in</span></div>
-        </div>
-      </aside>
-    </section>
+    <aside class="profile-card" aria-label="Profile summary"><div class="monogram">HK.</div><h2>Harshit Kumar</h2><p>B.Tech Mathematics &amp; Computing<br>Delhi Technological University</p><div class="tags"><span class="tag">Software engineering</span><span class="tag">ML systems</span><span class="tag">Full-stack development</span><span class="tag">Quantitative computing</span></div></aside>
+  </section>
 
-    <section id="work">
-      <div class="section-head">
-        <div><div class="kicker">Selected work</div><h2 class="section-title">A few projects worth exploring.</h2></div>
-        <p class="section-note">A curated starting point. The complete catalogue below includes every owned project, with source visibility and live demos labelled separately.</p>
-      </div>
-      <div class="feature-grid">
-        <article class="feature"><div><div class="label">Machine learning · Forecasting</div><h3>Nimbora</h3><p>Air-quality forecasting and evaluation across Indian monitoring stations, with feature engineering, model comparisons and a Streamlit interface.</p></div><a href="https://github.com/harshit2k9/Nimbora" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
-        <article class="feature"><div><div class="label">ML systems · NumPy</div><h3>LightEngine AI</h3><p>A framework-light image-classification pipeline built with NumPy. Benchmarks are explicitly scoped to its synthetic geometric-shape dataset.</p></div><a href="https://github.com/harshit2k9/LightEngine-AI" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
-        <article class="feature"><div><div class="label">Full-stack · Document workflows</div><h3>Doc-Vault</h3><p>A legal-document management prototype exploring case workflows, evidence handling and role-aware access controls.</p></div><a href="https://github.com/harshit2k9/Doc-Vault" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
-        <article class="feature"><div><div class="label">Mobile · Productivity</div><h3>Padhora</h3><p>A Flutter study-planning application with reminders, notes, points and a Supabase-backed data layer.</p></div><a href="https://github.com/harshit2k9/Padhora" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
-        <article class="feature"><div><div class="label">Data products · Sustainability</div><h3>Campus-Eco</h3><p>A campus energy and carbon-audit prototype. Public demo readings are labelled separately from simulated or measured telemetry.</p></div><a href="https://github.com/harshit2k9/Campus-Eco" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
-      </div>
-    </section>
+  <section id="work">
+    <div class="section-head"><div><div class="kicker">Selected work</div><h2 class="section-title">Projects with substance.</h2></div><p class="section-note">A focused selection of projects that demonstrate implementation, technical reasoning and an interest in understanding systems end to end.</p></div>
+    <div class="feature-grid">
+      <article class="feature"><div><div class="label">ML research · Forecasting</div><h3>Nimbora</h3><p>Air-quality forecasting research across 350 monitoring stations, with multiple forecast horizons, chronological and geographic evaluation, anomaly analysis and a Streamlit application.</p></div><a class="card-link" href="https://github.com/harshit2k9/Nimbora" target="_blank" rel="noopener noreferrer">Explore repository ↗</a></article>
+      <article class="feature"><div><div class="label">ML systems · NumPy</div><h3>LightEngine AI</h3><p>A from-scratch image-classification pipeline featuring signal-processing features, an MLP, backpropagation, numerical gradient checks and a lightweight Flask API. Reported accuracy is limited to a synthetic shape task.</p></div><a class="card-link" href="https://github.com/harshit2k9/LightEngine-AI" target="_blank" rel="noopener noreferrer">Explore repository ↗</a></article>
+      <article class="feature"><div><div class="label">Full-stack · Document workflows</div><h3>Doc-Vault</h3><p>A document-management prototype with web and Android clients, Supabase-backed data, role-aware workflows, document versioning and audit records. Security claims require independent deployment and policy verification.</p></div><a class="card-link" href="https://github.com/harshit2k9/Doc-Vault" target="_blank" rel="noopener noreferrer">Explore repository ↗</a></article>
+      <article class="feature"><div><div class="label">Mobile · Student productivity</div><h3>Padhora</h3><p>A Flutter study-planning application covering schedules, reminders, focus sessions, group collaboration and student learning resources.</p></div><a class="card-link" href="https://github.com/harshit2k9/Padhora" target="_blank" rel="noopener noreferrer">Explore repository ↗</a></article>
+      <article class="feature"><div><div class="label">Fintech · Mobile & backend</div><h3>Fundmf</h3><p>A Flutter and Firebase mutual-fund portfolio tracker with CAMS statement ingestion, transaction processing and NAV-based portfolio valuation.</p></div><a class="card-link" href="https://github.com/harshit2k9/fundmf" target="_blank" rel="noopener noreferrer">Explore repository ↗</a></article>
+      <article class="feature"><div><div class="label">Algorithms · Game AI</div><h3>Tic-Tac-Toe AI Engine</h3><p>A browser game with a deterministic minimax opponent, useful for exploring recursive search and decision-making in a finite game tree.</p></div><a class="card-link" href="https://github.com/harshit2k9/Tic-Tac-Toe-AI-Engine" target="_blank" rel="noopener noreferrer">Explore repository ↗</a></article>
+    </div>
+  </section>
 
-    <section id="about">
-      <div class="section-head"><div><div class="kicker">About</div><h2 class="section-title">Curiosity backed by implementation.</h2></div></div>
-      <div class="about-grid">
-        <article class="about-card"><h3>What I work on</h3><p>I enjoy taking projects from an initial idea through implementation: designing interfaces, connecting services, shaping data flows, testing assumptions and documenting trade-offs. My current interests span software engineering, ML engineering, full-stack development and quantitative research.</p></article>
-        <article class="about-card"><h3>Education &amp; community</h3><p>B.Tech in Mathematics &amp; Computing at Delhi Technological University. I also co-founded Fly High Local, a software initiative focused on digital products for local businesses.</p><div class="chips"><span class="chip">DTU</span><span class="chip">Product building</span><span class="chip">Open-source learning</span></div></article>
-      </div>
-      <div class="about-card" style="margin-top:16px"><h3>Technologies I’ve worked with</h3><div class="chips"><span class="chip">Python</span><span class="chip">C++</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">React</span><span class="chip">Node.js</span><span class="chip">Flutter / Dart</span><span class="chip">NumPy</span><span class="chip">Flask</span><span class="chip">FastAPI</span><span class="chip">Firebase</span><span class="chip">Supabase</span><span class="chip">PostgreSQL</span><span class="chip">GitHub Actions</span><span class="chip">Docker</span></div></div>
-    </section>
+  <section id="focus">
+    <div class="section-head"><div><div class="kicker">Technical interests</div><h2 class="section-title">What I’m building toward.</h2></div></div>
+    <div class="focus-grid">
+      <article class="info-card"><h3>Software engineering</h3><p>Data structures, algorithms, API design, testing, maintainable code and system fundamentals.</p></article>
+      <article class="info-card"><h3>Machine learning</h3><p>Mathematical foundations, feature engineering, model evaluation, reproducibility and deployment.</p></article>
+      <article class="info-card"><h3>Full-stack systems</h3><p>Web and mobile interfaces, backend services, databases, authentication and application architecture.</p></article>
+      <article class="info-card"><h3>Quantitative computing</h3><p>Linear algebra, probability, statistics, optimization and computational problem-solving.</p></article>
+    </div>
+  </section>
 
-    <section id="projects">
-      <div class="section-head"><div><div class="kicker">Project archive</div><h2 class="section-title">The full catalogue.</h2></div><p class="section-note">Public projects link directly to source. Private projects are listed for portfolio completeness but their source links are intentionally not exposed.</p></div>
-      <div class="toolbar">
-        <input class="search" id="project-search" type="search" placeholder="Search projects or technologies…" aria-label="Search projects">
-        <div class="filters" id="filters" aria-label="Filter projects"></div>
-      </div>
-      <div class="project-grid" id="project-grid" aria-live="polite"></div>
-    </section>
+  <section id="projects">
+    <div class="section-head"><div><div class="kicker">More selected repositories</div><h2 class="section-title">Experiments and tools.</h2></div><p class="section-note">A curated set of public projects beyond the featured work. This is not intended to be an exhaustive list of every repository.</p></div>
+    <div class="toolbar"><input class="search" id="project-search" type="search" placeholder="Search projects or technologies…" aria-label="Search projects"><div class="filters" id="filters" aria-label="Filter projects"></div></div>
+    <div class="project-grid" id="project-grid" aria-live="polite"></div>
+  </section>
 
-    <section id="collaborations">
-      <div class="section-head"><div><div class="kicker">Collaborations</div><h2 class="section-title">Work beyond my own repositories.</h2></div></div>
-      <div class="collab-grid">
-        <article class="collab"><h3>Fly High Local</h3><p>Software studio focused on websites, mobile applications and online ordering experiences for local businesses. Co-founded; software development leadership.</p><a href="https://flyhighlocal.qd.je/" target="_blank" rel="noopener noreferrer">Website ↗</a> · <a href="https://github.com/flyhighlocal/flyhighlocal" target="_blank" rel="noopener noreferrer">Collaborator repository ↗</a></article>
-        <article class="collab"><h3>DementiaModel VX 26</h3><p>External collaboration repository. The source is maintained by its owner; this portfolio does not imply repository ownership.</p><a href="https://github.com/anish-kumar007/DementiaModel_VX_26" target="_blank" rel="noopener noreferrer">Collaborator repository ↗</a></article>
-      </div>
-    </section>
+  <section id="about">
+    <div class="section-head"><div><div class="kicker">About</div><h2 class="section-title">Curiosity backed by implementation.</h2></div></div>
+    <div class="about-grid">
+      <article class="about-card"><h3>How I approach projects</h3><p>I like understanding a problem before choosing a tool. I focus on the data flow, implementation details, edge cases and trade-offs, then document what works, what remains incomplete and how results were evaluated.</p></article>
+      <article class="about-card"><h3>Education</h3><p>B.Tech in Mathematics &amp; Computing at Delhi Technological University. My academic interests connect mathematical methods with algorithms, software systems and data-driven applications.</p></article>
+    </div>
+  </section>
 
-    <section id="contact">
-      <div class="contact">
-        <div><div class="kicker">Contact</div><h2 class="section-title">Have a problem worth building for?</h2><p>For engineering opportunities, collaboration or project discussions, reach out.</p></div>
-        <div class="contact-links"><a class="btn primary" href="mailto:harshit2k9@gmail.com">Email me ↗</a><a class="btn" href="https://www.linkedin.com/in/harshit-hustle-code/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a class="btn" href="https://github.com/harshit2k9" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
-      </div>
-    </section>
-  </main>
-  <footer><div class="wrap footer-row"><span>© <span id="year"></span> Harshit Kumar. Built with HTML, CSS and JavaScript.</span><span>Designed to document work accurately—not inflate it.</span></div></footer>
-
-  <script>
-    const projects = [
-      {name:"AudioBook-Python",category:"Developer Tools",visibility:"Private",description:"Python CLI that extracts selectable PDF text and converts it to speech using gTTS, with configurable page ranges and output.",stack:"Python · pdfplumber · gTTS"},
-      {name:"Calculator Privacy Policy",repo:"calcprivacypolicy",category:"Web & UI",visibility:"Private",description:"Standalone privacy-policy page for a calculator application; policy claims require verification against the shipped app and its SDKs.",stack:"HTML · CSS"},
-      {name:"Campus-Eco",category:"AI & Data",visibility:"Public",description:"Campus energy and carbon-audit prototype with dashboards, ingestion APIs and virtual-meter support. Demo readings are not verified real-world savings.",stack:"React · TypeScript · Node.js",url:"https://github.com/harshit2k9/Campus-Eco"},
-      {name:"Chatoid",repo:"Chatoid-Real-Time-Communication-Hub",category:"Full-stack",visibility:"Public",description:"Browser-based real-time room-chat prototype using Firebase Cloud Firestore. Authentication and production-grade authorization remain future work.",stack:"HTML · Alpine.js · Firebase",url:"https://github.com/harshit2k9/Chatoid-Real-Time-Communication-Hub",demo:"https://harshit2k9.github.io/Chatoid-Real-Time-Communication-Hub/"},
-      {name:"Christmas Greeting",repo:"Christmas",category:"Web & UI",visibility:"Private",description:"Responsive festive landing page embedding an interactive Scratch project.",stack:"HTML · CSS · Scratch"},
-      {name:"CurrencyChange",repo:"currencychange",category:"Full-stack",visibility:"Private",description:"Currency conversion web application with a server-side provider proxy to keep API credentials out of browser code.",stack:"JavaScript · Node.js · Express"},
-      {name:"Doc-Vault",category:"Full-stack",visibility:"Public",description:"Legal and investigative document-management prototype exploring case workflows, evidence records and role-aware access. Not a certified case-management system.",stack:"FastAPI · React · Supabase",url:"https://github.com/harshit2k9/Doc-Vault"},
-      {name:"Find Movies",repo:"findmovies",category:"Full-stack",visibility:"Private",description:"Movie discovery and title-search interface backed by The Movie Database API through a Node.js proxy.",stack:"JavaScript · Node.js · TMDB"},
-      {name:"Harshit Kumar — Astro Site",repo:"Harshit-Kumar",category:"Web & UI",visibility:"Private",description:"Astro 5 and Starlight documentation-site workspace; remaining starter content should be replaced before presenting it as a finished product.",stack:"Astro · Starlight"},
-      {name:"Harshit Kumar App Catalogue",repo:"harshitkumar",category:"Web & UI",visibility:"Private",description:"Static catalogue site for mobile applications, with app discovery and informational pages.",stack:"HTML · CSS · JavaScript"},
-      {name:"LightEngine AI",repo:"LightEngine-AI",category:"AI & Data",visibility:"Public",description:"Framework-light image-classification pipeline implemented with NumPy. Current accuracy results apply to a procedurally generated four-class shape task.",stack:"Python · NumPy · Flask",url:"https://github.com/harshit2k9/LightEngine-AI"},
-      {name:"Mask Checker",repo:"MaskChecker",category:"AI & Data",visibility:"Public",description:"Browser-based image-classification demo using TensorFlow.js and a hosted Teachable Machine model.",stack:"HTML · JavaScript · TensorFlow.js",url:"https://github.com/harshit2k9/MaskChecker",pagesSetup:true},
-      {name:"Monty Hall Simulator",repo:"Monty-Hall-Paradox-Simulator",category:"Experiments & Games",visibility:"Public",description:"Interactive probability simulator for exploring the Monty Hall problem and comparing stay-versus-switch outcomes.",stack:"JavaScript · p5.js",url:"https://github.com/harshit2k9/Monty-Hall-Paradox-Simulator",demo:"https://harshit2k9.github.io/Monty-Hall-Paradox-Simulator/"},
-      {name:"My App Store",repo:"myappstore",category:"Web & UI",visibility:"Private",description:"Static catalogue of Android applications and APK release artifacts; provenance and signing should be verified before distribution.",stack:"HTML · CSS"},
-      {name:"Newszzz",category:"Full-stack",visibility:"Public",description:"News search and reading application with a Node.js backend proxy for NewsAPI.",stack:"JavaScript · Node.js · Express",url:"https://github.com/harshit2k9/Newszzz"},
-      {name:"Nimbora",category:"AI & Data",visibility:"Public",description:"Air-quality forecasting and evaluation across Indian monitoring stations, with feature engineering, model comparisons and a Streamlit interface.",stack:"Python · scikit-learn · XGBoost · Streamlit",url:"https://github.com/harshit2k9/Nimbora"},
-      {name:"Notes of Tomorrow",repo:"NotesOfTomorrow",category:"Web & UI",visibility:"Private",description:"Static educational website with subject pages, learning resources and topic notes.",stack:"HTML · CSS · JavaScript"},
-      {name:"Padhora",category:"Mobile & Product",visibility:"Public",description:"Flutter study-planning application with reminders, notes, points and a Supabase-backed data layer.",stack:"Flutter · Dart · Supabase",url:"https://github.com/harshit2k9/Padhora"},
-      {name:"PassX",category:"Developer Tools",visibility:"Private",description:"Browser-only password-list learning prototype. It stores entries in plaintext localStorage and must not be used for real credentials.",stack:"HTML · CSS · JavaScript"},
-      {name:"QR Code Generator",repo:"QRCodeGeneratorPython",category:"Developer Tools",visibility:"Private",description:"Python command-line utility that generates SVG and PNG QR codes from text or URLs with configurable output and scale.",stack:"Python · PyQRCode"},
-      {name:"Real-Time Weather App",repo:"Real-Time-Weather-App",category:"Web & UI",visibility:"Public",description:"Python-based weather application for retrieving and presenting current weather information.",stack:"Python",url:"https://github.com/harshit2k9/Real-Time-Weather-App"},
-      {name:"Rock Paper Scissors",repo:"RockPaperScissors",category:"Experiments & Games",visibility:"Private",description:"Browser-based Rock Paper Scissors game with player/computer scores and result feedback.",stack:"HTML · CSS · JavaScript"},
-      {name:"Shinakht — Backend Workspace",repo:"Shinakht_An_Identity",category:"AI & Data",visibility:"Public",description:"Partial Firebase/backend workspace for a patient-and-caregiver companion concept. Not a complete runnable mobile application or medical device.",stack:"Python · Firebase · Firestore",url:"https://github.com/harshit2k9/Shinakht_An_Identity"},
-      {name:"Shinakht — Flutter Client",repo:"shinakht_test_app",category:"Mobile & Product",visibility:"Private",description:"Flutter Android client workspace with patient and caregiver experiences backed by Firebase. Uses synthetic data for development.",stack:"Flutter · Dart · Firebase"},
-      {name:"ShopInOne",repo:"shopinone",category:"Web & UI",visibility:"Private",description:"Minimal static loading-screen and brand UI placeholder; not a functioning e-commerce application.",stack:"HTML · CSS"},
-      {name:"StudNote",category:"Web & UI",visibility:"Private",description:"Static educational landing-page prototype with subject cards and a Netlify contact form.",stack:"HTML · CSS · JavaScript"},
-      {name:"Tic-Tac-Toe AI Engine",repo:"Tic-Tac-Toe-AI-Engine",category:"Experiments & Games",visibility:"Public",description:"Browser-based Tic-Tac-Toe game with a deterministic minimax computer opponent.",stack:"JavaScript · p5.js · Minimax",url:"https://github.com/harshit2k9/Tic-Tac-Toe-AI-Engine",demo:"https://harshit2k9.github.io/Tic-Tac-Toe-AI-Engine/"},
-      {name:"Tic-Tac-Toe",repo:"tictactoe",category:"Experiments & Games",visibility:"Private",description:"Two-player browser Tic-Tac-Toe game with winner and draw detection and terminal-state handling.",stack:"HTML · CSS · JavaScript"},
-      {name:"Typing Speed Test",repo:"TypingSpeedTest",category:"Web & UI",visibility:"Public",description:"Browser-based typing-speed test for measuring typing performance.",stack:"HTML · CSS · JavaScript",url:"https://github.com/harshit2k9/TypingSpeedTest",demo:"https://harshit2k9.github.io/TypingSpeedTest/"},
-      {name:"UnSearch",repo:"Unsearch",category:"Web & UI",visibility:"Public",description:"Single-page Unsplash image-search interface with pagination, loading/error states and responsive result cards.",stack:"HTML · Alpine.js · Unsplash API",url:"https://github.com/harshit2k9/Unsearch",pagesSetup:true},
-      {name:"Weatheroni",repo:"weatheroni",category:"Full-stack",visibility:"Private",description:"Weather dashboard using a Node.js proxy to call the Weather by API Ninjas provider.",stack:"JavaScript · Node.js · Express"},
-      {name:"Web Gazette",repo:"webgazette",category:"Full-stack",visibility:"Private",description:"Express-backed news reader that queries NewsAPI through a server-side key and validated API route.",stack:"JavaScript · Node.js · Express"}
-    ];
-    const categories = ["All","AI & Data","Full-stack","Mobile & Product","Web & UI","Developer Tools","Experiments & Games"];
-    const grid = document.getElementById("project-grid");
-    const filters = document.getElementById("filters");
-    const search = document.getElementById("project-search");
-    let activeCategory = "All";
-    categories.forEach((category) => {
-      const button = document.createElement("button");
-      button.className = "filter";
-      button.type = "button";
-      button.textContent = category;
-      button.setAttribute("aria-pressed", category === activeCategory ? "true" : "false");
-      button.addEventListener("click", () => {
-        activeCategory = category;
-        filters.querySelectorAll("button").forEach((item) => item.setAttribute("aria-pressed", item.textContent === activeCategory ? "true" : "false"));
-        renderProjects();
-      });
-      filters.appendChild(button);
+  <section id="contact"><div class="contact"><div><div class="kicker">Contact</div><h2 class="section-title">Let’s discuss useful problems.</h2><p>For engineering opportunities, collaboration or project discussions, reach out.</p></div><div class="contact-links"><a class="btn primary" href="mailto:harshit2k9@gmail.com">Email ↗</a><a class="btn" href="https://www.linkedin.com/in/harshit-hustle-code/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a class="btn" href="https://github.com/harshit2k9" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></section>
+</main>
+<footer><div class="wrap footer-row"><span>© <span id="year"></span> Harshit Kumar.</span><span>Built with HTML, CSS and JavaScript · No tracking scripts.</span></div></footer>
+<script>
+  const projects = [
+    {name:"Monty Hall Simulator",category:"Experiments",description:"Interactive simulation of the Monty Hall problem, comparing stay and switch strategies against the theoretical probabilities.",stack:"JavaScript · p5.js",url:"https://github.com/harshit2k9/Monty-Hall-Paradox-Simulator"},
+    {name:"Mask Checker",category:"Machine learning",description:"Browser-based image-classification demo using TensorFlow.js and a hosted Teachable Machine model. Predictions are not intended for consequential decisions.",stack:"JavaScript · TensorFlow.js",url:"https://github.com/harshit2k9/MaskChecker"},
+    {name:"UnSearch",category:"Web applications",description:"A lightweight Unsplash image-search interface with client-side search and pagination.",stack:"HTML · Alpine.js · Unsplash API",url:"https://github.com/harshit2k9/Unsearch"},
+    {name:"Web Gazette",category:"Backend & APIs",description:"Express-backed news reader that queries NewsAPI through a server-side API route.",stack:"Node.js · Express · NewsAPI",url:"https://github.com/harshit2k9/webgazette"},
+    {name:"Weatheroni",category:"Backend & APIs",description:"Weather dashboard using an Express proxy to retrieve provider data without exposing the API credential in browser code.",stack:"JavaScript · Node.js · Express",url:"https://github.com/harshit2k9/weatheroni"},
+    {name:"Typing Speed Test",category:"Web applications",description:"Browser-based typing practice application with a timer and live typing metrics.",stack:"HTML · CSS · JavaScript",url:"https://github.com/harshit2k9/TypingSpeedTest"},
+    {name:"QR Code Generator",category:"Developer tools",description:"Python command-line utility that generates SVG and PNG QR codes from text or URLs.",stack:"Python",url:"https://github.com/harshit2k9/QRCodeGeneratorPython"},
+    {name:"AudioBook-Python",category:"Developer tools",description:"Python CLI that extracts selectable text from PDFs and converts it to speech using gTTS. Extracted text is sent to the external TTS service.",stack:"Python · pdfplumber · gTTS",url:"https://github.com/harshit2k9/AudioBook-Python"}
+  ];
+  const categories = ["All","Machine learning","Web applications","Backend & APIs","Developer tools","Experiments"];
+  const grid = document.getElementById("project-grid");
+  const filters = document.getElementById("filters");
+  const search = document.getElementById("project-search");
+  let activeCategory = "All";
+  function renderProjects(){
+    const term=search.value.trim().toLowerCase();
+    const visible=projects.filter(p=>(activeCategory==="All"||p.category===activeCategory)&&[p.name,p.description,p.stack,p.category].join(" ").toLowerCase().includes(term));
+    grid.replaceChildren();
+    if(!visible.length){const empty=document.createElement("p");empty.className="empty";empty.textContent="No projects match this search.";grid.appendChild(empty);return;}
+    visible.forEach(p=>{
+      const card=document.createElement("article");card.className="project";
+      const top=document.createElement("div");top.className="project-top";
+      const category=document.createElement("span");category.className="category";category.textContent=p.category;top.appendChild(category);
+      const title=document.createElement("h3");title.textContent=p.name;
+      const description=document.createElement("p");description.textContent=p.description;
+      const bottom=document.createElement("div");bottom.className="project-bottom";
+      const stack=document.createElement("span");stack.className="stack";stack.textContent=p.stack;
+      const link=document.createElement("a");link.className="project-link";link.href=p.url;link.target="_blank";link.rel="noopener noreferrer";link.textContent="Source ↗";
+      bottom.append(stack,link);card.append(top,title,description,bottom);grid.appendChild(card);
     });
-    function renderProjects() {
-      const term = search.value.trim().toLowerCase();
-      const visible = projects.filter((project) => {
-        const categoryMatch = activeCategory === "All" || project.category === activeCategory;
-        const text = [project.name,project.repo,project.description,project.stack,project.category].join(" ").toLowerCase();
-        return categoryMatch && text.includes(term);
-      });
-      grid.replaceChildren();
-      if (!visible.length) {
-        const empty = document.createElement("p"); empty.className = "empty"; empty.textContent = "No projects match this search."; grid.appendChild(empty); return;
-      }
-      visible.forEach((project) => {
-        const card = document.createElement("article"); card.className = "project";
-        const top = document.createElement("div"); top.className = "project-top";
-        const category = document.createElement("span"); category.className = "category"; category.textContent = project.category;
-        const visibility = document.createElement("span"); visibility.className = "visibility"; visibility.textContent = project.visibility + " source";
-        top.append(category,visibility);
-        const title = document.createElement("h3"); title.textContent = project.name;
-        const description = document.createElement("p"); description.textContent = project.description;
-        const bottom = document.createElement("div"); bottom.className = "project-bottom";
-        const stack = document.createElement("span"); stack.className = "stack"; stack.textContent = project.stack;
-        bottom.appendChild(stack);
-        if (project.demo) {
-          const demo = document.createElement("a"); demo.className = "project-link"; demo.href = project.demo; demo.target = "_blank"; demo.rel = "noopener noreferrer"; demo.textContent = "Live demo ↗"; bottom.appendChild(demo);
-        } else if (project.pagesSetup) {
-          const setup = document.createElement("a"); setup.className = "project-link"; setup.href = "https://github.com/harshit2k9/" + project.repo + "/settings/pages"; setup.target = "_blank"; setup.rel = "noopener noreferrer"; setup.textContent = "Enable Pages ↗"; bottom.appendChild(setup);
-        }
-        if (project.url) {
-          const link = document.createElement("a"); link.className = "project-link"; link.href = project.url; link.target = "_blank"; link.rel = "noopener noreferrer"; link.textContent = "Source ↗"; bottom.appendChild(link);
-        } else {
-          const note = document.createElement("span"); note.className = "private-note"; note.textContent = "Private repository"; bottom.appendChild(note);
-        }
-        card.append(top,title,description,bottom); grid.appendChild(card);
-      });
-    }
-    search.addEventListener("input",renderProjects);
-    document.getElementById("year").textContent = new Date().getFullYear();
-    renderProjects();
-  </script>
+  }
+  categories.forEach(category=>{
+    const button=document.createElement("button");button.type="button";button.className="filter";button.textContent=category;button.setAttribute("aria-pressed",category==="All"?"true":"false");
+    button.addEventListener("click",()=>{activeCategory=category;filters.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.textContent===category?"true":"false"));renderProjects();});
+    filters.appendChild(button);
+  });
+  search.addEventListener("input",renderProjects);
+  document.getElementById("year").textContent=new Date().getFullYear();
+  renderProjects();
+</script>
 </body>
 </html>
