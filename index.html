@@ -76,7 +76,7 @@ body.intro-active{overflow:hidden}
 .intro-name i{color:var(--lime);font-weight:400}
 .intro-tagline{color:#9aa697;font-size:clamp(.78rem,1.5vw,1rem);letter-spacing:.1em}
 .intro-progress{position:absolute;bottom:0;left:0;right:0;height:3px;background:#202a20}
-.intro-progress span{display:block;height:100%;width:0;background:var(--lime);box-shadow:0 0 20px var(--lime);animation:introLoad 5.7s linear forwards}
+.intro-progress span{display:block;height:100%;width:0;background:var(--lime);box-shadow:0 0 20px var(--lime);animation:introLoad 50s linear forwards}
 @keyframes introRise{from{opacity:0;transform:translateY(28px) scale(.97);filter:blur(10px)}to{opacity:1;transform:none;filter:blur(0)}}
 @keyframes orbitReveal{to{transform:translate(-50%,-50%) scale(1) rotate(18deg)}}
 @keyframes avatarGlow{0%,100%{box-shadow:0 0 28px rgba(197,242,119,.08)}50%{box-shadow:0 0 65px rgba(197,242,119,.25)}}
@@ -235,7 +235,7 @@ body.intro-active{overflow:hidden}
   let introClosed=false;
   const closeIntro=()=>{if(introClosed)return;introClosed=true;intro.classList.add('is-leaving');document.body.classList.remove('intro-active');setTimeout(()=>intro.remove(),900);};
   skipIntro.addEventListener('click',closeIntro);
-  window.setTimeout(closeIntro,window.matchMedia('(prefers-reduced-motion: reduce)').matches?250:6000);
+  window.setTimeout(closeIntro,window.matchMedia('(prefers-reduced-motion: reduce)').matches?250:50000);
 
   const menuButton=document.getElementById('menu-toggle');
   const nav=document.getElementById('nav-links');
