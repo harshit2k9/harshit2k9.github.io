@@ -8,7 +8,7 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Harshit Kumar — Software, ML & Mathematics">
   <meta property="og:description" content="A portfolio of software projects, machine learning experiments and technical interests.">
-  <meta property="og:image" content="https://harshit2k9.github.io/assets/harshit-profile.svg">
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/72488354?v=4">
   <meta name="color-scheme" content="dark">
   <title>Harshit Kumar — Software, ML & Mathematics</title>
   <link rel="icon" type="image/svg+xml" href="assets/harshit-profile.svg">
@@ -57,21 +57,73 @@
     @media(max-width:680px){.visual-frame{width:min(84%,340px);transform:none;animation:none}.portrait{width:clamp(170px,52%,210px);height:clamp(170px,52%,210px)}.signal-band{grid-template-columns:1fr auto}.signal-label{grid-column:1/-1}.signal-detail{grid-column:1/-1}.signal-band>a{grid-column:1/-1;grid-row:auto}.visual-caption{left:16px;right:16px}.frame-tag,.frame-live{top:14px;font-size:.53rem}}
     @media(prefers-reduced-motion:reduce){.hero:before,.visual-frame,.visual-frame:before,.portrait,.frame-live i,.frame-progress span{animation:none!important}}
 
+
+/* Full-screen cinematic opening sequence */
+.cinematic-intro{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;overflow:hidden;background:#0b100c;color:#edf2e9;opacity:1;visibility:visible;transition:opacity .8s ease,visibility .8s ease}
+.cinematic-intro.is-leaving{opacity:0;visibility:hidden;pointer-events:none}
+body.intro-active{overflow:hidden}
+.intro-grain{position:absolute;inset:-50%;opacity:.12;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");animation:grainShift .18s steps(2) infinite}
+.intro-orbit{position:absolute;width:min(76vw,760px);aspect-ratio:1;border:1px solid rgba(197,242,119,.13);border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%) scale(.75);animation:orbitReveal 2.8s cubic-bezier(.2,.75,.2,1) forwards}
+.intro-orbit-two{width:min(56vw,560px);border-color:rgba(197,242,119,.08);animation-delay:.12s}
+.intro-topline,.intro-bottom{position:absolute;left:clamp(22px,5vw,72px);right:clamp(22px,5vw,72px);display:flex;justify-content:space-between;gap:20px;font-size:.62rem;letter-spacing:.18em;font-weight:800;color:#899688}
+.intro-topline{top:clamp(22px,5vh,52px)}.intro-bottom{bottom:clamp(22px,5vh,52px);align-items:center}
+.intro-bottom button{border:1px solid #3b493b;color:#dce8d5;background:transparent;padding:10px 14px;font-size:.62rem;letter-spacing:.14em;cursor:pointer}
+.intro-center{position:relative;text-align:center;z-index:2;animation:introRise 1.2s cubic-bezier(.16,.75,.25,1) both}
+.intro-avatar-wrap{width:clamp(86px,11vw,132px);height:clamp(86px,11vw,132px);margin:0 auto 26px;padding:5px;border:1px solid rgba(197,242,119,.6);border-radius:50%;box-shadow:0 0 60px rgba(197,242,119,.12);animation:avatarGlow 3s ease-in-out infinite}
+.intro-avatar{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.intro-overline{font-size:.62rem;letter-spacing:.28em;color:var(--lime);font-weight:800}
+.intro-name{font:clamp(3.2rem,10vw,8.8rem)/.98 Georgia,serif;letter-spacing:-.075em;margin:18px 0 14px}
+.intro-name i{color:var(--lime);font-weight:400}
+.intro-tagline{color:#9aa697;font-size:clamp(.78rem,1.5vw,1rem);letter-spacing:.1em}
+.intro-progress{position:absolute;bottom:0;left:0;right:0;height:3px;background:#202a20}
+.intro-progress span{display:block;height:100%;width:0;background:var(--lime);box-shadow:0 0 20px var(--lime);animation:introLoad 3.1s linear forwards}
+@keyframes introRise{from{opacity:0;transform:translateY(28px) scale(.97);filter:blur(10px)}to{opacity:1;transform:none;filter:blur(0)}}
+@keyframes orbitReveal{to{transform:translate(-50%,-50%) scale(1) rotate(18deg)}}
+@keyframes avatarGlow{0%,100%{box-shadow:0 0 28px rgba(197,242,119,.08)}50%{box-shadow:0 0 65px rgba(197,242,119,.25)}}
+@keyframes introLoad{to{width:100%}}@keyframes grainShift{0%{transform:translate(0,0)}100%{transform:translate(2%,-2%)}}
+.archive-section{background:#121813;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.archive-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.archive-card{min-height:205px;padding:19px;border:1px solid var(--line);background:linear-gradient(145deg,#1b241c,#141a15);display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+.archive-card:hover{transform:translateY(-3px);border-color:#718c55}
+.archive-card-top{display:flex;justify-content:space-between;gap:10px;color:var(--soft);font-size:.61rem;letter-spacing:.1em;text-transform:uppercase}
+.archive-card h3{font-size:1.1rem;letter-spacing:-.035em;margin:17px 0 7px}
+.archive-card p{font-size:.78rem;color:var(--muted);margin:0 0 15px}
+.archive-card>a{font-size:.73rem;color:var(--lime);font-weight:800;margin-top:auto}
+@media(max-width:900px){.archive-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.archive-grid{grid-template-columns:1fr}.intro-topline,.intro-bottom{font-size:.5rem;letter-spacing:.1em}.intro-bottom{align-items:flex-end}.intro-name{font-size:clamp(3.3rem,15vw,5.5rem)}}
+@media(prefers-reduced-motion:reduce){.cinematic-intro{transition:none}.intro-center,.intro-orbit,.intro-avatar-wrap,.intro-progress span,.intro-grain{animation:none!important}.intro-progress span{width:100%}}
+
   </style>
 </head>
-<body>
+<body class="intro-active">
+
+<div class="cinematic-intro" id="cinematic-intro" aria-label="Portfolio opening sequence">
+  <div class="intro-grain"></div><div class="intro-orbit intro-orbit-one"></div><div class="intro-orbit intro-orbit-two"></div>
+  <div class="intro-topline"><span>HK / PORTFOLIO</span><span>MATHEMATICS × COMPUTING</span></div>
+  <div class="intro-center">
+    <div class="intro-avatar-wrap"><img src="https://avatars.githubusercontent.com/u/72488354?v=4" alt="" class="intro-avatar"></div>
+    <div class="intro-overline">INDEPENDENT BUILDER · DTU</div>
+    <div class="intro-name">Harshit <i>Kumar.</i></div>
+    <div class="intro-tagline">Ideas become systems.</div>
+  </div>
+  <div class="intro-bottom"><span>SOFTWARE / ML / MATHEMATICS</span><button type="button" id="skip-intro">SKIP INTRO ↗</button></div>
+  <div class="intro-progress"><span></span></div>
+</div>
+
 <header class="site-header">
   <div class="wrap nav">
     <a class="brand" href="#home" aria-label="Harshit Kumar home">HK<span class="brand-mark">.</span></a>
     <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
     <nav class="nav-links" id="nav-links" aria-label="Main navigation">
-      <a href="#work">Work</a><a href="#focus">Interests</a><a href="#about">About</a><a href="https://github.com/harshit2k9" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="nav-cta" href="#contact">Get in touch ↗</a>
+      <a href="#work">Featured</a><a href="#all-projects">All projects</a><a href="#focus">Interests</a><a href="#about">About</a><a href="https://github.com/harshit2k9" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="nav-cta" href="#contact">Get in touch ↗</a>
     </nav>
   </div>
 </header>
 <main id="home">
   <div class="wrap">
+
     <section class="hero">
+
       <div class="hero-content">
         <div class="eyebrow">Mathematics &amp; Computing · DTU</div>
         <h1>Ideas into <span>working</span> systems.</h1>
@@ -84,7 +136,7 @@
       <div class="hero-visual" aria-label="Profile portrait">
         <div class="visual-frame">
           <span class="orbit-dot dot-a"></span><span class="orbit-dot dot-b"></span><span class="frame-tag">FIELD NOTES / 2026</span><span class="frame-live"><i></i> IN MOTION</span>
-          <img class="portrait" src="assets/harshit-profile.svg" alt="Portrait of Harshit Kumar" width="142" height="142">
+          <img class="portrait" src="https://avatars.githubusercontent.com/u/72488354?v=4" alt="Harshit Kumar GitHub avatar" width="142" height="142">
           <div class="visual-caption"><div><span>Harshit Kumar · DTU</span><strong>Curiosity, captured in progress.</strong></div><div class="visual-index">HK</div></div><div class="frame-progress"><span></span></div>
         </div>
         <div class="side-note">Curiosity · Engineering · Iteration</div>
@@ -94,15 +146,6 @@
       <div class="meta-item"><div class="meta-label">Education</div><div class="meta-value">B.Tech · Delhi Technological University</div></div>
       <div class="meta-item"><div class="meta-label">Core interests</div><div class="meta-value">Software · Machine Learning · Quantitative methods</div></div>
       <div class="meta-item"><div class="meta-label">Based in</div><div class="meta-value">Delhi, India</div></div>
-    </div>
-  </div>
-
-  <div class="wrap">
-    <div class="signal-band reveal" aria-label="Selected milestone">
-      <div class="signal-label">A recent team milestone</div>
-      <div class="signal-main"><strong>6<sup>th</sup></strong><span>place at CodeQuest 2.0</span></div>
-      <div class="signal-detail">FullOnReps · among 600+ teams · DotRepo hackathon</div>
-      <a href="https://www.linkedin.com/in/harshit-hustle-code/" target="_blank" rel="noopener noreferrer">More on LinkedIn ↗</a>
     </div>
   </div>
 
@@ -119,9 +162,39 @@
     </div>
   </section>
 
+
+  <section class="content-section archive-section" id="all-projects">
+    <div class="wrap">
+      <div class="section-head reveal"><div><div class="kicker">02 / Project archive</div><h2 class="section-title">The complete <em>build log.</em></h2></div><p class="section-intro">A broader index of projects and experiments across mobile, web, machine learning, algorithms and utilities. Some are active builds; others are smaller learning projects and prototypes.</p></div>
+      <div class="archive-grid"><article class="archive-card reveal"><div class="archive-card-top"><span>01</span><span>Student productivity · Flutter / Supabase</span></div><h3>Padhora</h3><p>Smart timetables, class reminders, attendance, focus sessions and campus collaboration.</p><a href="https://github.com/harshit2k9/Padhora" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="archive-card reveal"><div class="archive-card-top"><span>02</span><span>Assistive technology · Flutter / Firebase</span></div><h3>Smriti</h3><p>A dual-interface patient and caregiver support concept focused on accessible cognitive-care workflows.</p><a href="https://www.linkedin.com/in/harshit-hustle-code/" target="_blank" rel="noopener noreferrer">LinkedIn project ↗</a></article>
+<article class="archive-card reveal"><div class="archive-card-top"><span>03</span><span>Machine learning · Air-quality forecasting</span></div><h3>Nimbora</h3><p>An air-quality forecasting project exploring AQI and PM2.5 prediction across Indian monitoring stations.</p><a href="https://github.com/harshit2k9/Nimbora" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="archive-card reveal"><div class="archive-card-top"><span>04</span><span>Machine learning · From scratch</span></div><h3>LightEngine AI</h3><p>A low-memory image-classification pipeline with hand-crafted features and a NumPy neural network.</p><a href="https://github.com/harshit2k9/LightEngine-AI" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="archive-card reveal"><div class="archive-card-top"><span>05</span><span>Document workflows · Web / Android</span></div><h3>Doc-Vault</h3><p>A document-management prototype exploring secure storage, versioning and structured workflows.</p><a href="https://github.com/harshit2k9/Doc-Vault" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="archive-card reveal"><div class="archive-card-top"><span>06</span><span>Realtime communication</span></div><h3>Chatoid</h3><p>A room-based text chat application using Firebase for live messaging.</p><a href="https://github.com/harshit2k9/Chatoid-Real-Time-Communication-Hub" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="archive-card reveal"><div class="archive-card-top"><span>07</span><span>Browser game · JavaScript</span></div><h3>Shoot The Enemy</h3><p>A 2D arcade shooter built with Canvas, procedural spawning and pixel-level collision detection.</p><a href="https://github.com/harshit2k9/Shoot-The-Enemy-2D-Game-Collision-Engine" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="archive-card reveal"><div class="archive-card-top"><span>08</span><span>Algorithms · Minimax</span></div><h3>Tic-Tac-Toe AI Engine</h3><p>A minimax-based game-playing engine that searches possible board states.</p><a href="https://github.com/harshit2k9/Tic-Tac-Toe-AI-Engine" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="archive-card reveal"><div class="archive-card-top"><span>09</span><span>Identity / profile project</span></div><h3>Shinakht: An Identity</h3><p>A personal identity-oriented project from the public repository collection.</p><a href="https://github.com/harshit2k9/Shinakht_An_Identity" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="archive-card reveal"><div class="archive-card-top"><span>10</span><span>Web utility</span></div><h3>Unsearch</h3><p>A small web project exploring alternative search and discovery workflows.</p><a href="https://github.com/harshit2k9/Unsearch" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="archive-card reveal"><div class="archive-card-top"><span>11</span><span>Computer vision / utility</span></div><h3>MaskChecker</h3><p>A project exploring mask detection and visual classification.</p><a href="https://github.com/harshit2k9/MaskChecker" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="archive-card reveal"><div class="archive-card-top"><span>12</span><span>Probability · Simulation</span></div><h3>Monty Hall Paradox Simulator</h3><p>An interactive simulation for exploring the Monty Hall probability puzzle.</p><a href="https://github.com/harshit2k9/Monty-Hall-Paradox-Simulator" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="archive-card reveal"><div class="archive-card-top"><span>13</span><span>News application</span></div><h3>Newszzz</h3><p>A project for browsing and presenting news content.</p><a href="https://github.com/harshit2k9/Newszzz" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="archive-card reveal"><div class="archive-card-top"><span>14</span><span>Web publishing</span></div><h3>WebGazette</h3><p>A web-based publishing and reading project.</p><a href="https://github.com/harshit2k9/webgazette" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="archive-card reveal"><div class="archive-card-top"><span>15</span><span>Weather utility</span></div><h3>Weatheroni</h3><p>A weather-focused application experiment.</p><a href="https://github.com/harshit2k9/weatheroni" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="archive-card reveal"><div class="archive-card-top"><span>16</span><span>Weather · API integration</span></div><h3>Real-Time Weather App</h3><p>A real-time weather application.</p><a href="https://github.com/harshit2k9/Real-Time-Weather-App" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="archive-card reveal"><div class="archive-card-top"><span>17</span><span>Game · Web</span></div><h3>TicTacToe</h3><p>A classic Tic-Tac-Toe implementation.</p><a href="https://github.com/harshit2k9/tictactoe" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="archive-card reveal"><div class="archive-card-top"><span>18</span><span>Game · Web</span></div><h3>Rock Paper Scissors</h3><p>A browser-based Rock Paper Scissors game.</p><a href="https://github.com/harshit2k9/RockPaperScissors" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="archive-card reveal"><div class="archive-card-top"><span>19</span><span>Python utility</span></div><h3>QR Code Generator</h3><p>A Python project for generating QR codes.</p><a href="https://github.com/harshit2k9/QRCodeGeneratorPython" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="archive-card reveal"><div class="archive-card-top"><span>20</span><span>Interactive utility</span></div><h3>Typing Speed Test</h3><p>A typing-speed practice tool.</p><a href="https://github.com/harshit2k9/TypingSpeedTest" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="archive-card reveal"><div class="archive-card-top"><span>21</span><span>Python · Audio</span></div><h3>AudioBook Python</h3><p>A Python audiobook-related utility project.</p><a href="https://github.com/harshit2k9/AudioBook-Python" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="archive-card reveal"><div class="archive-card-top"><span>22</span><span>Finance / web project</span></div><h3>FundMF</h3><p>A finance-oriented web project from the public repository archive.</p><a href="https://github.com/harshit2k9/fundmf" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="archive-card reveal"><div class="archive-card-top"><span>23</span><span>Algorithms · Learning archive</span></div><h3>DSA Practice</h3><p>An evolving repository for data-structures and algorithms practice.</p><a href="https://github.com/harshit2k9/DSA_Practice" target="_blank" rel="noopener noreferrer">View repository ↗</a></article></div>
+    </div>
+  </section>
+
   <section class="content-section focus-section" id="focus">
     <div class="wrap">
-      <div class="section-head reveal"><div><div class="kicker">02 / Areas of interest</div><h2 class="section-title">What keeps me <em>curious.</em></h2></div><p class="section-intro">A balanced mix of engineering practice and mathematical exploration. I’m interested in the fundamentals as much as the finished product.</p></div>
+      <div class="section-head reveal"><div><div class="kicker">03 / Areas of interest</div><h2 class="section-title">What keeps me <em>curious.</em></h2></div><p class="section-intro">A balanced mix of engineering practice and mathematical exploration. I’m interested in the fundamentals as much as the finished product.</p></div>
       <div class="focus-grid reveal">
         <article class="focus-card"><div class="focus-number">01</div><h3>Software engineering</h3><p>Data structures, algorithms, clean architecture, testing and building dependable applications.</p></article>
         <article class="focus-card"><div class="focus-number">02</div><h3>Machine learning</h3><p>Model fundamentals, feature engineering, evaluation, reproducibility and practical applications.</p></article>
@@ -134,7 +207,7 @@
   <section class="content-section" id="about">
     <div class="wrap">
       <div class="about-grid reveal">
-        <div><div class="kicker">03 / A little about me</div><h2 class="section-title">Think deeply.<br><em>Build thoughtfully.</em></h2><p class="about-aside">Student · Builder · Lifelong learner</p></div>
+        <div><div class="kicker">04 / A little about me</div><h2 class="section-title">Think deeply.<br><em>Build thoughtfully.</em></h2><p class="about-aside">Student · Builder · Lifelong learner</p></div>
         <div class="about-copy">
           <p>I enjoy the process of taking an idea from a rough question to a working implementation.</p>
           <p>Studying Mathematics &amp; Computing at DTU gives me a way to connect abstract concepts with practical engineering. Outside coursework, I spend time building applications, exploring machine learning, and strengthening my problem-solving skills.</p>
@@ -148,7 +221,7 @@
   <section class="content-section" id="contact">
     <div class="wrap">
       <div class="contact-panel reveal">
-        <div><div class="kicker">04 / Contact</div><h2>Have an interesting<br>problem in mind?</h2><p>I'm open to thoughtful conversations about software, machine learning, projects and learning opportunities.</p></div>
+        <div><div class="kicker">05 / Contact</div><h2>Have an interesting<br>problem in mind?</h2><p>I'm open to thoughtful conversations about software, machine learning, projects and learning opportunities.</p></div>
         <div class="contact-actions"><a class="button primary" href="mailto:harshit2k9@gmail.com">Email me ↗</a><a class="button" href="https://www.linkedin.com/in/harshit-hustle-code/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a><a class="button" href="https://github.com/harshit2k9" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a></div>
       </div>
     </div>
@@ -156,6 +229,14 @@
 </main>
 <footer><div class="wrap footer-row"><span>© <span id="year"></span> Harshit Kumar. Built with care.</span><div class="footer-links"><a href="mailto:harshit2k9@gmail.com">Email</a><a href="https://github.com/harshit2k9" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/harshit-hustle-code/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div><span>Designed &amp; developed by Harshit.</span></div></footer>
 <script>
+
+  const intro=document.getElementById('cinematic-intro');
+  const skipIntro=document.getElementById('skip-intro');
+  let introClosed=false;
+  const closeIntro=()=>{if(introClosed)return;introClosed=true;intro.classList.add('is-leaving');document.body.classList.remove('intro-active');setTimeout(()=>intro.remove(),900);};
+  skipIntro.addEventListener('click',closeIntro);
+  window.setTimeout(closeIntro,window.matchMedia('(prefers-reduced-motion: reduce)').matches?250:3300);
+
   const menuButton=document.getElementById('menu-toggle');
   const nav=document.getElementById('nav-links');
   menuButton.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));menuButton.textContent=open?'Close':'Menu';});
