@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" role="img" aria-labelledby="title desc">
+<title id="title">Harshit's tech avatar</title><desc id="desc">Original illustrated developer character in a dark futuristic hoodie with cyan and lime interface accents.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10213a"/><stop offset="1" stop-color="#080d19"/></linearGradient>
+ <linearGradient id="hood" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#263b5a"/><stop offset="1" stop-color="#101a2d"/></linearGradient>
+ <linearGradient id="skin" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#f5c29c"/><stop offset="1" stop-color="#c77f69"/></linearGradient>
+ <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#27334c"/><stop offset=".55" stop-color="#111827"/><stop offset="1" stop-color="#07101c"/></linearGradient>
+ <linearGradient id="cyan"><stop stop-color="#35d8ff"/><stop offset="1" stop-color="#6c8dff"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#6f9dc2" stroke-opacity=".12"/></pattern>
+</defs>
+<rect width="640" height="760" rx="34" fill="url(#bg)"/><rect width="640" height="760" rx="34" fill="url(#grid)"/>
+<circle cx="322" cy="325" r="235" fill="none" stroke="#39d9ff" stroke-opacity=".18" stroke-width="2" stroke-dasharray="3 12"/>
+<circle cx="322" cy="325" r="196" fill="none" stroke="#b8f36b" stroke-opacity=".22"/>
+<g filter="url(#glow)" opacity=".85"><path d="M65 252h105v84H65z" fill="#0b2944" stroke="#39d9ff"/><path d="m91 284 15-13 15 13m-15-13v37m26-24 15 13-15 13" fill="none" stroke="#39d9ff" stroke-width="5" stroke-linecap="round"/><path d="M475 178h105v105H475z" fill="#0b2944" stroke="#b8f36b"/><circle cx="527" cy="230" r="30" fill="none" stroke="#b8f36b"/><path d="M497 230h60m-30-30v60m-20-49q20 49 40 0m-40 38q20-49 40 0" fill="none" stroke="#b8f36b" stroke-width="2"/></g>
+<g opacity=".7" fill="#b8f36b"><circle cx="112" cy="478" r="5"/><circle cx="536" cy="411" r="4"/><circle cx="455" cy="95" r="3"/></g>
+<!-- shoulders and hoodie -->
+<path d="M91 760c12-145 72-228 180-250h105c108 22 168 105 180 250z" fill="url(#hood)" stroke="#3b5879" stroke-width="4"/>
+<path d="M202 535q120 88 236 0l56 225H146z" fill="#111c30" stroke="#344c6b" stroke-width="4"/>
+<path d="M220 514q-36 28-48 85l74 50 73-82-28-65zM420 514q36 28 48 85l-74 50-73-82 28-65z" fill="#1c2e48" stroke="#4a678a" stroke-width="4"/>
+<path d="M271 501v86l49 48 49-48v-86" fill="url(#skin)"/>
+<!-- face -->
+<path d="M211 269q0-121 109-139 111 17 110 139l-15 135q-9 91-95 105-87-14-96-105z" fill="url(#skin)" stroke="#a9655c" stroke-width="3"/>
+<path d="M207 292q-35-75 9-160 32-68 111-73 112-8 147 94 15 43-2 131l-27-33-15-76q-54 13-111-13-44 39-96 39z" fill="url(#hair)" stroke="#080f1d" stroke-width="6"/>
+<path d="M214 183q40-100 126-89 67 8 102 70-72-44-119-20-48 25-109 39zm15 26q31-52 74-68-13 43-74 68zm111-88q58 8 91 54-48-23-91-54z" fill="#35435e"/>
+<path d="M236 302q30-22 61-3m50 0q31-19 61 3" fill="none" stroke="#49313a" stroke-width="8" stroke-linecap="round"/>
+<path d="M249 317q20-13 39 0m69 0q20-13 39 0" fill="none" stroke="#17243a" stroke-width="7" stroke-linecap="round"/>
+<ellipse cx="268" cy="320" rx="5" ry="7" fill="#101827"/><ellipse cx="377" cy="320" rx="5" ry="7" fill="#101827"/>
+<path d="M320 327q-10 39-3 45l15 1" fill="none" stroke="#b87568" stroke-width="5" stroke-linecap="round"/>
+<path d="M292 403q29 18 58 0" fill="none" stroke="#8f4d50" stroke-width="5" stroke-linecap="round"/>
+<path d="M205 294q-15 4-13 35 4 25 23 24m210-59q15 4 13 35-4 25-23 24" fill="url(#skin)" stroke="#a9655c" stroke-width="4"/>
+<!-- hoodie details -->
+<path d="M218 539q102 76 204 0" fill="none" stroke="#4c6787" stroke-width="7"/>
+<path d="M282 586l-5 111m81-111 5 111" stroke="#657d9a" stroke-width="5" stroke-linecap="round"/>
+<path d="M288 604l32 25 32-25" fill="none" stroke="#39d9ff" stroke-width="4"/>
+<path d="M145 679h73m-73 14h42m235-14h73m-73 14h42" stroke="#b8f36b" stroke-width="5" stroke-linecap="round"/>
+<g font-family="monospace" font-size="13" fill="#8bdfff"><text x="38" y="62">HK / SYSTEM ONLINE</text><text x="436" y="713">BUILD • LEARN • REPEAT</text></g>
+<path d="M28 92h70M28 92v70M612 668h-70m70 0v-70" fill="none" stroke="#b8f36b" stroke-width="3"/>
+</svg>
